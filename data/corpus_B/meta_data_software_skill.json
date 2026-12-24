@@ -1,0 +1,64 @@
+ {
+  "table_id": "software_skills",
+  "title": "Software Skills",
+  "description": "Provide Software Skills workplace examples.",
+  "data_dictionary": "https://www.onetcenter.org/dictionary/31.1/json/software_skills.html",
+  "column": [
+    {
+      "column_id": "onetsoc_code",
+      "optional": false,
+      "title": "O*NET-SOC Code",
+      "description": "O*NET-SOC Code",
+      "type": "Text",
+      "format": "Character(10)"
+    },
+    {
+      "column_id": "title",
+      "optional": false,
+      "title": "Title",
+      "description": "O*NET-SOC Title",
+      "type": "Text",
+      "format": "Character Varying(150)"
+    },
+    {
+      "column_id": "workplace_example",
+      "optional": false,
+      "title": "Workplace Example",
+      "description": "Software skill example",
+      "type": "Text",
+      "format": "Character Varying(150)"
+    },
+    {
+      "column_id": "element_id",
+      "optional": false,
+      "title": "Element ID",
+      "description": "Content Model Outline Position",
+      "type": "Text",
+      "format": "Character Varying(20)"
+    },
+    {
+      "column_id": "element_name",
+      "optional": false,
+      "title": "Element Name",
+      "description": "Content Model Element Name",
+      "type": "Text",
+      "format": "Character Varying(150)"
+    },
+    {
+      "column_id": "hot_technology",
+      "optional": false,
+      "title": "Hot Technology",
+      "description": "Whether example is classified as a hot technology (Y=yes, N=no)",
+      "type": "Text",
+      "format": "Character(1)"
+    },
+    {
+      "column_id": "in_demand",
+      "optional": false,
+      "title": "In Demand",
+      "description": "Whether example is classified as in demand for the occupation (Y=yes, N=no)",
+      "type": "Text",
+      "format": "Character(1)"
+    }
+  ]
+}
