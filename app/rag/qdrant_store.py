@@ -254,5 +254,6 @@ if __name__ == "__main__":
 
     index_chunks(
         chunks=chunks,
+        
         dataset_metadata=dataset_metadata,
     )
