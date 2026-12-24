@@ -1,0 +1,20 @@
+# Activate the Poetry virtual environment
+poetry env activate
+
+# Install all dependencies from pyproject.toml / poetry.lock
+poetry install
+
+# Add a package
+poetry add torch
+
+# Add a development dependency
+poetry add --group dev black
+
+# Launch JupyterLab
+poetry run jupyter lab
+
+# Display installed packages
+poetry show
+
+# Update the lock file
+poetry lock
