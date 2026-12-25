@@ -1,0 +1,109 @@
+
+=== GRAPH INDEXING SUMMARY ===
+{
+  "source": "software_skill.json",
+  "total_records": 31821,
+  "matched_records": 31179,
+  "not_found_records": 642,
+  "missing_software_names": 0,
+  "unique_software_names_searched": 8751
+}
+
+=== SAMPLE MATCHES ===
+{
+  "onetsoc_code": "11-1011.00",
+  "title": "Chief Executives",
+  "workplace_example": "Adobe Acrobat",
+  "element_id": "2.E.5.b",
+  "element_name": "Document management software",
+  "hot_technology": "Y",
+  "in_demand": "N",
+  "graph_match_status": "matched",
+  "graph_competencies": [
+    {
+      "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-01656316-d819-11e9-8250-782bcb5df6ac",
+      "label": "Adobe Acrobat",
+      "categories": [
+        "Software Skills"
+      ],
+      "parents": [
+        {
+          "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b76d30-4d80-11f1-8990-005056bdd76e",
+          "label": "Software to store, organize, or search documents or files from other software or from paper copies."
+        }
+      ],
+      "children": [],
+      "score": 2.0
+    }
+  ]
+}
+{
+  "onetsoc_code": "11-1011.00",
+  "title": "Chief Executives",
+  "workplace_example": "AdSense Tracker",
+  "element_id": "2.E.6.f",
+  "element_name": "Database user interface and query software",
+  "hot_technology": "N",
+  "in_demand": "N",
+  "graph_match_status": "matched",
+  "graph_competencies": [
+    {
+      "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-015ee6cf-d819-11e9-8250-782bcb5df6ac",
+      "label": "AdSense Tracker",
+      "categories": [
+        "Software Skills"
+      ],
+      "parents": [
+        {
+          "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b8d01c-4d80-11f1-8990-005056bdd76e",
+          "label": "Software to query, present, or edit information stored in a database system."
+        }
+      ],
+      "children": [],
+      "score": 2.0
+    }
+  ]
+}
+{
+  "onetsoc_code": "11-1011.00",
+  "title": "Chief Executives",
+  "workplace_example": "Atlassian JIRA",
+  "element_id": "2.E.5.a",
+  "element_name": "Content workflow software",
+  "hot_technology": "Y",
+  "in_demand": "N",
+  "graph_match_status": "matched",
+  "graph_competencies": [
+    {
+      "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-015ef25f-d819-11e9-8250-782bcb5df6ac",
+      "label": "Atlassian JIRA",
+      "categories": [
+        "Software Skills"
+      ],
+      "parents": [
+        {
+          "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b7348e-4d80-11f1-8990-005056bdd76e",
+          "label": "Software to create, manage, or optimize content creation processes. May include collaboration or scheduling features."
+        }
+      ],
+      "children": [],
+      "score": 2.0
+    },
+    {
+      "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-0162811b-d819-11e9-8250-782bcb5df6ac",
+      "label": "Atlassian JIRA",
+      "categories": [
+        "Software Skills"
+      ],
+      "parents": [
+        {
+          "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17a74b4b-4d80-11f1-8990-005056bdd76e",
+          "label": "Software to plan, organize, staff, or control the completion of a product or set of tasks."
+        }
+      ],
+      "children": [],
+      "score": 2.0
+    }
+  ]
+}
+(jobscope-ai-py3.11) PS D:\master IAC s3\Text_meaning\JobScope_AI\JobScope-AI> 

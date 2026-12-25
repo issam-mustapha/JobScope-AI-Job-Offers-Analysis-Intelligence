@@ -1,0 +1,5138 @@
+[
+    {
+        "record_index": 39,
+        "onetsoc_code": "11-1011.00",
+        "occupation_title": "Chief Executives",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 84,
+        "onetsoc_code": "11-1021.00",
+        "occupation_title": "General and Operations Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 91,
+        "onetsoc_code": "11-1021.00",
+        "occupation_title": "General and Operations Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 167,
+        "onetsoc_code": "11-1021.00",
+        "occupation_title": "General and Operations Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 178,
+        "onetsoc_code": "11-1021.00",
+        "occupation_title": "General and Operations Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 224,
+        "onetsoc_code": "11-1031.00",
+        "occupation_title": "Legislators",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 263,
+        "onetsoc_code": "11-2011.00",
+        "occupation_title": "Advertising and Promotions Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 348,
+        "onetsoc_code": "11-2021.00",
+        "occupation_title": "Marketing Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 430,
+        "onetsoc_code": "11-2021.00",
+        "occupation_title": "Marketing Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 439,
+        "onetsoc_code": "11-2021.00",
+        "occupation_title": "Marketing Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 478,
+        "onetsoc_code": "11-2022.00",
+        "occupation_title": "Sales Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 503,
+        "onetsoc_code": "11-2022.00",
+        "occupation_title": "Sales Managers",
+        "software_name": "Inventory software",
+        "element_name": "Inventory management software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 541,
+        "onetsoc_code": "11-2022.00",
+        "occupation_title": "Sales Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 547,
+        "onetsoc_code": "11-2022.00",
+        "occupation_title": "Sales Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 701,
+        "onetsoc_code": "11-3012.00",
+        "occupation_title": "Administrative Services Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 703,
+        "onetsoc_code": "11-3012.00",
+        "occupation_title": "Administrative Services Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 736,
+        "onetsoc_code": "11-3012.00",
+        "occupation_title": "Administrative Services Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 740,
+        "onetsoc_code": "11-3012.00",
+        "occupation_title": "Administrative Services Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 756,
+        "onetsoc_code": "11-3013.00",
+        "occupation_title": "Facilities Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 788,
+        "onetsoc_code": "11-3013.00",
+        "occupation_title": "Facilities Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 808,
+        "onetsoc_code": "11-3013.01",
+        "occupation_title": "Security Managers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 813,
+        "onetsoc_code": "11-3013.01",
+        "occupation_title": "Security Managers",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 825,
+        "onetsoc_code": "11-3013.01",
+        "occupation_title": "Security Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 956,
+        "onetsoc_code": "11-3021.00",
+        "occupation_title": "Computer and Information Systems Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 979,
+        "onetsoc_code": "11-3021.00",
+        "occupation_title": "Computer and Information Systems Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1017,
+        "onetsoc_code": "11-3031.00",
+        "occupation_title": "Financial Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1056,
+        "onetsoc_code": "11-3031.00",
+        "occupation_title": "Financial Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1060,
+        "onetsoc_code": "11-3031.00",
+        "occupation_title": "Financial Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1112,
+        "onetsoc_code": "11-3031.01",
+        "occupation_title": "Treasurers and Controllers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1154,
+        "onetsoc_code": "11-3051.00",
+        "occupation_title": "Industrial Production Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1163,
+        "onetsoc_code": "11-3051.00",
+        "occupation_title": "Industrial Production Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1189,
+        "onetsoc_code": "11-3051.00",
+        "occupation_title": "Industrial Production Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1216,
+        "onetsoc_code": "11-3051.01",
+        "occupation_title": "Quality Control Systems Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1266,
+        "onetsoc_code": "11-3051.03",
+        "occupation_title": "Biofuels Production Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1309,
+        "onetsoc_code": "11-3061.00",
+        "occupation_title": "Purchasing Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1327,
+        "onetsoc_code": "11-3061.00",
+        "occupation_title": "Purchasing Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1356,
+        "onetsoc_code": "11-3071.00",
+        "occupation_title": "Transportation, Storage, and Distribution Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1367,
+        "onetsoc_code": "11-3071.00",
+        "occupation_title": "Transportation, Storage, and Distribution Managers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1449,
+        "onetsoc_code": "11-3071.04",
+        "occupation_title": "Supply Chain Managers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1488,
+        "onetsoc_code": "11-3071.04",
+        "occupation_title": "Supply Chain Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1564,
+        "onetsoc_code": "11-3111.00",
+        "occupation_title": "Compensation and Benefits Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1652,
+        "onetsoc_code": "11-3121.00",
+        "occupation_title": "Human Resources Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1759,
+        "onetsoc_code": "11-3131.00",
+        "occupation_title": "Training and Development Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1865,
+        "onetsoc_code": "11-9021.00",
+        "occupation_title": "Construction Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 1875,
+        "onetsoc_code": "11-9021.00",
+        "occupation_title": "Construction Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2017,
+        "onetsoc_code": "11-9033.00",
+        "occupation_title": "Education Administrators, Postsecondary",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2053,
+        "onetsoc_code": "11-9033.00",
+        "occupation_title": "Education Administrators, Postsecondary",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2091,
+        "onetsoc_code": "11-9041.00",
+        "occupation_title": "Architectural and Engineering Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2170,
+        "onetsoc_code": "11-9041.00",
+        "occupation_title": "Architectural and Engineering Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2236,
+        "onetsoc_code": "11-9051.00",
+        "occupation_title": "Food Service Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2327,
+        "onetsoc_code": "11-9072.00",
+        "occupation_title": "Entertainment and Recreation Managers, Except Gambling",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2390,
+        "onetsoc_code": "11-9111.00",
+        "occupation_title": "Medical and Health Services Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2461,
+        "onetsoc_code": "11-9111.00",
+        "occupation_title": "Medical and Health Services Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2468,
+        "onetsoc_code": "11-9111.00",
+        "occupation_title": "Medical and Health Services Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2495,
+        "onetsoc_code": "11-9121.00",
+        "occupation_title": "Natural Sciences Managers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2510,
+        "onetsoc_code": "11-9121.00",
+        "occupation_title": "Natural Sciences Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2553,
+        "onetsoc_code": "11-9121.01",
+        "occupation_title": "Clinical Research Coordinators",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2563,
+        "onetsoc_code": "11-9121.02",
+        "occupation_title": "Water Resource Specialists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2564,
+        "onetsoc_code": "11-9121.02",
+        "occupation_title": "Water Resource Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2580,
+        "onetsoc_code": "11-9121.02",
+        "occupation_title": "Water Resource Specialists",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2704,
+        "onetsoc_code": "11-9161.00",
+        "occupation_title": "Emergency Management Directors",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2794,
+        "onetsoc_code": "11-9199.01",
+        "occupation_title": "Regulatory Affairs Managers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2949,
+        "onetsoc_code": "11-9199.08",
+        "occupation_title": "Loss Prevention Managers",
+        "software_name": "Reporting software",
+        "element_name": "Database reporting software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2954,
+        "onetsoc_code": "11-9199.09",
+        "occupation_title": "Wind Energy Operations Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 2978,
+        "onetsoc_code": "11-9199.10",
+        "occupation_title": "Wind Energy Development Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3024,
+        "onetsoc_code": "13-1011.00",
+        "occupation_title": "Agents and Business Managers of Artists, Performers, and Athletes",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3075,
+        "onetsoc_code": "13-1022.00",
+        "occupation_title": "Wholesale and Retail Buyers, Except Farm Products",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3098,
+        "onetsoc_code": "13-1022.00",
+        "occupation_title": "Wholesale and Retail Buyers, Except Farm Products",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3125,
+        "onetsoc_code": "13-1023.00",
+        "occupation_title": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3155,
+        "onetsoc_code": "13-1023.00",
+        "occupation_title": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3266,
+        "onetsoc_code": "13-1041.00",
+        "occupation_title": "Compliance Officers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3281,
+        "onetsoc_code": "13-1041.01",
+        "occupation_title": "Environmental Compliance Inspectors",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3282,
+        "onetsoc_code": "13-1041.01",
+        "occupation_title": "Environmental Compliance Inspectors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3314,
+        "onetsoc_code": "13-1041.03",
+        "occupation_title": "Equal Opportunity Representatives and Officers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3340,
+        "onetsoc_code": "13-1041.04",
+        "occupation_title": "Government Property Inspectors and Investigators",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3345,
+        "onetsoc_code": "13-1041.04",
+        "occupation_title": "Government Property Inspectors and Investigators",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3348,
+        "onetsoc_code": "13-1041.04",
+        "occupation_title": "Government Property Inspectors and Investigators",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3379,
+        "onetsoc_code": "13-1041.06",
+        "occupation_title": "Coroners",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3449,
+        "onetsoc_code": "13-1051.00",
+        "occupation_title": "Cost Estimators",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3549,
+        "onetsoc_code": "13-1071.00",
+        "occupation_title": "Human Resources Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3563,
+        "onetsoc_code": "13-1071.00",
+        "occupation_title": "Human Resources Specialists",
+        "software_name": "Google",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3630,
+        "onetsoc_code": "13-1071.00",
+        "occupation_title": "Human Resources Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3714,
+        "onetsoc_code": "13-1075.00",
+        "occupation_title": "Labor Relations Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3717,
+        "onetsoc_code": "13-1081.00",
+        "occupation_title": "Logisticians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3744,
+        "onetsoc_code": "13-1081.01",
+        "occupation_title": "Logistics Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3801,
+        "onetsoc_code": "13-1081.02",
+        "occupation_title": "Logistics Analysts",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3832,
+        "onetsoc_code": "13-1081.02",
+        "occupation_title": "Logistics Analysts",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3836,
+        "onetsoc_code": "13-1081.02",
+        "occupation_title": "Logistics Analysts",
+        "software_name": "Reporting software",
+        "element_name": "Database reporting software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3913,
+        "onetsoc_code": "13-1082.00",
+        "occupation_title": "Project Management Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 3981,
+        "onetsoc_code": "13-1111.00",
+        "occupation_title": "Management Analysts",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4096,
+        "onetsoc_code": "13-1111.00",
+        "occupation_title": "Management Analysts",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4111,
+        "onetsoc_code": "13-1111.00",
+        "occupation_title": "Management Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4204,
+        "onetsoc_code": "13-1131.00",
+        "occupation_title": "Fundraisers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4291,
+        "onetsoc_code": "13-1141.00",
+        "occupation_title": "Compensation, Benefits, and Job Analysis Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4346,
+        "onetsoc_code": "13-1151.00",
+        "occupation_title": "Training and Development Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4403,
+        "onetsoc_code": "13-1151.00",
+        "occupation_title": "Training and Development Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4468,
+        "onetsoc_code": "13-1161.00",
+        "occupation_title": "Market Research Analysts and Marketing Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4541,
+        "onetsoc_code": "13-1161.00",
+        "occupation_title": "Market Research Analysts and Marketing Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4547,
+        "onetsoc_code": "13-1161.00",
+        "occupation_title": "Market Research Analysts and Marketing Specialists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4602,
+        "onetsoc_code": "13-1161.01",
+        "occupation_title": "Search Marketing Strategists",
+        "software_name": "Google",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4695,
+        "onetsoc_code": "13-1199.05",
+        "occupation_title": "Sustainability Specialists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4699,
+        "onetsoc_code": "13-1199.05",
+        "occupation_title": "Sustainability Specialists",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4811,
+        "onetsoc_code": "13-1199.07",
+        "occupation_title": "Security Management Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 4923,
+        "onetsoc_code": "13-2011.00",
+        "occupation_title": "Accountants and Auditors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5015,
+        "onetsoc_code": "13-2011.00",
+        "occupation_title": "Accountants and Auditors",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5034,
+        "onetsoc_code": "13-2011.00",
+        "occupation_title": "Accountants and Auditors",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5131,
+        "onetsoc_code": "13-2023.00",
+        "occupation_title": "Appraisers and Assessors of Real Estate",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5191,
+        "onetsoc_code": "13-2031.00",
+        "occupation_title": "Budget Analysts",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5389,
+        "onetsoc_code": "13-2051.00",
+        "occupation_title": "Financial and Investment Analysts",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5403,
+        "onetsoc_code": "13-2051.00",
+        "occupation_title": "Financial and Investment Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5405,
+        "onetsoc_code": "13-2051.00",
+        "occupation_title": "Financial and Investment Analysts",
+        "software_name": "Reporting software",
+        "element_name": "Database reporting software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5562,
+        "onetsoc_code": "13-2053.00",
+        "occupation_title": "Insurance Underwriters",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5700,
+        "onetsoc_code": "13-2054.00",
+        "occupation_title": "Financial Risk Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5717,
+        "onetsoc_code": "13-2054.00",
+        "occupation_title": "Financial Risk Specialists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5719,
+        "onetsoc_code": "13-2054.00",
+        "occupation_title": "Financial Risk Specialists",
+        "software_name": "Reporting software",
+        "element_name": "Database reporting software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5796,
+        "onetsoc_code": "13-2061.00",
+        "occupation_title": "Financial Examiners",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5819,
+        "onetsoc_code": "13-2071.00",
+        "occupation_title": "Credit Counselors",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 5896,
+        "onetsoc_code": "13-2072.00",
+        "occupation_title": "Loan Officers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6004,
+        "onetsoc_code": "13-2099.01",
+        "occupation_title": "Financial Quantitative Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6031,
+        "onetsoc_code": "13-2099.04",
+        "occupation_title": "Fraud Examiners, Investigators and Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6105,
+        "onetsoc_code": "15-1211.00",
+        "occupation_title": "Computer Systems Analysts",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6250,
+        "onetsoc_code": "15-1211.00",
+        "occupation_title": "Computer Systems Analysts",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6270,
+        "onetsoc_code": "15-1211.00",
+        "occupation_title": "Computer Systems Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6397,
+        "onetsoc_code": "15-1211.01",
+        "occupation_title": "Health Informatics Specialists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6585,
+        "onetsoc_code": "15-1212.00",
+        "occupation_title": "Information Security Analysts",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6789,
+        "onetsoc_code": "15-1221.00",
+        "occupation_title": "Computer and Information Research Scientists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6936,
+        "onetsoc_code": "15-1231.00",
+        "occupation_title": "Computer Network Support Specialists",
+        "software_name": "Route",
+        "element_name": "Network monitoring software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 6998,
+        "onetsoc_code": "15-1232.00",
+        "occupation_title": "Computer User Support Specialists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 7021,
+        "onetsoc_code": "15-1232.00",
+        "occupation_title": "Computer User Support Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 7150,
+        "onetsoc_code": "15-1232.00",
+        "occupation_title": "Computer User Support Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 7256,
+        "onetsoc_code": "15-1241.00",
+        "occupation_title": "Computer Network Architects",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 7504,
+        "onetsoc_code": "15-1241.01",
+        "occupation_title": "Telecommunications Engineering Specialists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 7626,
+        "onetsoc_code": "15-1242.00",
+        "occupation_title": "Database Administrators",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 7761,
+        "onetsoc_code": "15-1242.00",
+        "occupation_title": "Database Administrators",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 7786,
+        "onetsoc_code": "15-1242.00",
+        "occupation_title": "Database Administrators",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 8074,
+        "onetsoc_code": "15-1243.00",
+        "occupation_title": "Database Architects",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 8100,
+        "onetsoc_code": "15-1243.00",
+        "occupation_title": "Database Architects",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 8265,
+        "onetsoc_code": "15-1243.01",
+        "occupation_title": "Data Warehousing Specialists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 8279,
+        "onetsoc_code": "15-1243.01",
+        "occupation_title": "Data Warehousing Specialists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 8377,
+        "onetsoc_code": "15-1244.00",
+        "occupation_title": "Network and Computer Systems Administrators",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 8511,
+        "onetsoc_code": "15-1244.00",
+        "occupation_title": "Network and Computer Systems Administrators",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 8795,
+        "onetsoc_code": "15-1251.00",
+        "occupation_title": "Computer Programmers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 8816,
+        "onetsoc_code": "15-1251.00",
+        "occupation_title": "Computer Programmers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 9089,
+        "onetsoc_code": "15-1252.00",
+        "occupation_title": "Software Developers",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 9179,
+        "onetsoc_code": "15-1252.00",
+        "occupation_title": "Software Developers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 9204,
+        "onetsoc_code": "15-1252.00",
+        "occupation_title": "Software Developers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 9367,
+        "onetsoc_code": "15-1253.00",
+        "occupation_title": "Software Quality Assurance Analysts and Testers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 9527,
+        "onetsoc_code": "15-1253.00",
+        "occupation_title": "Software Quality Assurance Analysts and Testers",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 9613,
+        "onetsoc_code": "15-1253.00",
+        "occupation_title": "Software Quality Assurance Analysts and Testers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 9635,
+        "onetsoc_code": "15-1253.00",
+        "occupation_title": "Software Quality Assurance Analysts and Testers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 9932,
+        "onetsoc_code": "15-1254.00",
+        "occupation_title": "Web Developers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10161,
+        "onetsoc_code": "15-1255.00",
+        "occupation_title": "Web and Digital Interface Designers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10175,
+        "onetsoc_code": "15-1255.00",
+        "occupation_title": "Web and Digital Interface Designers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10409,
+        "onetsoc_code": "15-1299.02",
+        "occupation_title": "Geographic Information Systems Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10496,
+        "onetsoc_code": "15-1299.02",
+        "occupation_title": "Geographic Information Systems Technologists and Technicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10533,
+        "onetsoc_code": "15-1299.03",
+        "occupation_title": "Document Management Specialists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10655,
+        "onetsoc_code": "15-1299.04",
+        "occupation_title": "Penetration Testers",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10764,
+        "onetsoc_code": "15-1299.05",
+        "occupation_title": "Information Security Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10767,
+        "onetsoc_code": "15-1299.05",
+        "occupation_title": "Information Security Engineers",
+        "software_name": "Reporting software",
+        "element_name": "Database reporting software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10836,
+        "onetsoc_code": "15-1299.06",
+        "occupation_title": "Digital Forensics Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 10941,
+        "onetsoc_code": "15-1299.08",
+        "occupation_title": "Computer Systems Engineers/Architects",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11037,
+        "onetsoc_code": "15-1299.08",
+        "occupation_title": "Computer Systems Engineers/Architects",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11097,
+        "onetsoc_code": "15-1299.08",
+        "occupation_title": "Computer Systems Engineers/Architects",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11113,
+        "onetsoc_code": "15-1299.08",
+        "occupation_title": "Computer Systems Engineers/Architects",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11213,
+        "onetsoc_code": "15-1299.09",
+        "occupation_title": "Information Technology Project Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11403,
+        "onetsoc_code": "15-1299.09",
+        "occupation_title": "Information Technology Project Managers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11432,
+        "onetsoc_code": "15-1299.09",
+        "occupation_title": "Information Technology Project Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11534,
+        "onetsoc_code": "15-2011.00",
+        "occupation_title": "Actuaries",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11615,
+        "onetsoc_code": "15-2021.00",
+        "occupation_title": "Mathematicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11652,
+        "onetsoc_code": "15-2031.00",
+        "occupation_title": "Operations Research Analysts",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11716,
+        "onetsoc_code": "15-2031.00",
+        "occupation_title": "Operations Research Analysts",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11723,
+        "onetsoc_code": "15-2031.00",
+        "occupation_title": "Operations Research Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11789,
+        "onetsoc_code": "15-2041.00",
+        "occupation_title": "Statisticians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11825,
+        "onetsoc_code": "15-2041.01",
+        "occupation_title": "Biostatisticians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11828,
+        "onetsoc_code": "15-2041.01",
+        "occupation_title": "Biostatisticians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11849,
+        "onetsoc_code": "15-2041.01",
+        "occupation_title": "Biostatisticians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11930,
+        "onetsoc_code": "15-2051.00",
+        "occupation_title": "Data Scientists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11931,
+        "onetsoc_code": "15-2051.00",
+        "occupation_title": "Data Scientists",
+        "software_name": "Reporting software",
+        "element_name": "Database reporting software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 11989,
+        "onetsoc_code": "15-2051.01",
+        "occupation_title": "Business Intelligence Analysts",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12099,
+        "onetsoc_code": "15-2051.01",
+        "occupation_title": "Business Intelligence Analysts",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12116,
+        "onetsoc_code": "15-2051.01",
+        "occupation_title": "Business Intelligence Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12120,
+        "onetsoc_code": "15-2051.01",
+        "occupation_title": "Business Intelligence Analysts",
+        "software_name": "Reporting software",
+        "element_name": "Database reporting software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12222,
+        "onetsoc_code": "15-2099.01",
+        "occupation_title": "Bioinformatics Technicians",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12247,
+        "onetsoc_code": "15-2099.01",
+        "occupation_title": "Bioinformatics Technicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12275,
+        "onetsoc_code": "17-1011.00",
+        "occupation_title": "Architects, Except Landscape and Naval",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12287,
+        "onetsoc_code": "17-1011.00",
+        "occupation_title": "Architects, Except Landscape and Naval",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12335,
+        "onetsoc_code": "17-1012.00",
+        "occupation_title": "Landscape Architects",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12364,
+        "onetsoc_code": "17-1021.00",
+        "occupation_title": "Cartographers and Photogrammetrists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12394,
+        "onetsoc_code": "17-1021.00",
+        "occupation_title": "Cartographers and Photogrammetrists",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12425,
+        "onetsoc_code": "17-1022.00",
+        "occupation_title": "Surveyors",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12474,
+        "onetsoc_code": "17-1022.01",
+        "occupation_title": "Geodetic Surveyors",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12517,
+        "onetsoc_code": "17-2011.00",
+        "occupation_title": "Aerospace Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12596,
+        "onetsoc_code": "17-2021.00",
+        "occupation_title": "Agricultural Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12625,
+        "onetsoc_code": "17-2031.00",
+        "occupation_title": "Bioengineers and Biomedical Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12716,
+        "onetsoc_code": "17-2031.00",
+        "occupation_title": "Bioengineers and Biomedical Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12754,
+        "onetsoc_code": "17-2041.00",
+        "occupation_title": "Chemical Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12795,
+        "onetsoc_code": "17-2041.00",
+        "occupation_title": "Chemical Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12806,
+        "onetsoc_code": "17-2051.00",
+        "occupation_title": "Civil Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12833,
+        "onetsoc_code": "17-2051.00",
+        "occupation_title": "Civil Engineers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12877,
+        "onetsoc_code": "17-2051.01",
+        "occupation_title": "Transportation Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12908,
+        "onetsoc_code": "17-2051.02",
+        "occupation_title": "Water/Wastewater Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12961,
+        "onetsoc_code": "17-2061.00",
+        "occupation_title": "Computer Hardware Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 12985,
+        "onetsoc_code": "17-2061.00",
+        "occupation_title": "Computer Hardware Engineers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13004,
+        "onetsoc_code": "17-2061.00",
+        "occupation_title": "Computer Hardware Engineers",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13076,
+        "onetsoc_code": "17-2071.00",
+        "occupation_title": "Electrical Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13126,
+        "onetsoc_code": "17-2071.00",
+        "occupation_title": "Electrical Engineers",
+        "software_name": "MAGIC",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13193,
+        "onetsoc_code": "17-2072.00",
+        "occupation_title": "Electronics Engineers, Except Computer",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13205,
+        "onetsoc_code": "17-2072.00",
+        "occupation_title": "Electronics Engineers, Except Computer",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13209,
+        "onetsoc_code": "17-2072.00",
+        "occupation_title": "Electronics Engineers, Except Computer",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13261,
+        "onetsoc_code": "17-2072.01",
+        "occupation_title": "Radio Frequency Identification Device Specialists",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13296,
+        "onetsoc_code": "17-2081.00",
+        "occupation_title": "Environmental Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13349,
+        "onetsoc_code": "17-2111.00",
+        "occupation_title": "Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13421,
+        "onetsoc_code": "17-2111.02",
+        "occupation_title": "Fire-Prevention and Protection Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13468,
+        "onetsoc_code": "17-2112.00",
+        "occupation_title": "Industrial Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13538,
+        "onetsoc_code": "17-2112.00",
+        "occupation_title": "Industrial Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13577,
+        "onetsoc_code": "17-2112.01",
+        "occupation_title": "Human Factors Engineers and Ergonomists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13615,
+        "onetsoc_code": "17-2112.01",
+        "occupation_title": "Human Factors Engineers and Ergonomists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13713,
+        "onetsoc_code": "17-2112.02",
+        "occupation_title": "Validation Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13740,
+        "onetsoc_code": "17-2112.03",
+        "occupation_title": "Manufacturing Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13767,
+        "onetsoc_code": "17-2112.03",
+        "occupation_title": "Manufacturing Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13780,
+        "onetsoc_code": "17-2121.00",
+        "occupation_title": "Marine Engineers and Naval Architects",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13815,
+        "onetsoc_code": "17-2131.00",
+        "occupation_title": "Materials Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13824,
+        "onetsoc_code": "17-2131.00",
+        "occupation_title": "Materials Engineers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13853,
+        "onetsoc_code": "17-2141.00",
+        "occupation_title": "Mechanical Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13917,
+        "onetsoc_code": "17-2141.00",
+        "occupation_title": "Mechanical Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13943,
+        "onetsoc_code": "17-2141.01",
+        "occupation_title": "Fuel Cell Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 13981,
+        "onetsoc_code": "17-2141.02",
+        "occupation_title": "Automotive Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14013,
+        "onetsoc_code": "17-2141.02",
+        "occupation_title": "Automotive Engineers",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14056,
+        "onetsoc_code": "17-2151.00",
+        "occupation_title": "Mining and Geological Engineers, Including Mining Safety Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14108,
+        "onetsoc_code": "17-2161.00",
+        "occupation_title": "Nuclear Engineers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14140,
+        "onetsoc_code": "17-2171.00",
+        "occupation_title": "Petroleum Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14170,
+        "onetsoc_code": "17-2171.00",
+        "occupation_title": "Petroleum Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14188,
+        "onetsoc_code": "17-2199.03",
+        "occupation_title": "Energy Engineers, Except Wind and Solar",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14222,
+        "onetsoc_code": "17-2199.03",
+        "occupation_title": "Energy Engineers, Except Wind and Solar",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14231,
+        "onetsoc_code": "17-2199.05",
+        "occupation_title": "Mechatronics Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14247,
+        "onetsoc_code": "17-2199.05",
+        "occupation_title": "Mechatronics Engineers",
+        "software_name": "IBM Rational",
+        "element_name": "Development environment software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14250,
+        "onetsoc_code": "17-2199.05",
+        "occupation_title": "Mechatronics Engineers",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14289,
+        "onetsoc_code": "17-2199.06",
+        "occupation_title": "Microsystems Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14374,
+        "onetsoc_code": "17-2199.07",
+        "occupation_title": "Photonics Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14390,
+        "onetsoc_code": "17-2199.07",
+        "occupation_title": "Photonics Engineers",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14415,
+        "onetsoc_code": "17-2199.07",
+        "occupation_title": "Photonics Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14426,
+        "onetsoc_code": "17-2199.08",
+        "occupation_title": "Robotics Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14482,
+        "onetsoc_code": "17-2199.08",
+        "occupation_title": "Robotics Engineers",
+        "software_name": "Testing software",
+        "element_name": "Analytical or scientific software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14494,
+        "onetsoc_code": "17-2199.09",
+        "occupation_title": "Nanosystems Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14544,
+        "onetsoc_code": "17-2199.10",
+        "occupation_title": "Wind Energy Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14605,
+        "onetsoc_code": "17-2199.11",
+        "occupation_title": "Solar Energy Systems Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14614,
+        "onetsoc_code": "17-2199.11",
+        "occupation_title": "Solar Energy Systems Engineers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14644,
+        "onetsoc_code": "17-2199.11",
+        "occupation_title": "Solar Energy Systems Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14674,
+        "onetsoc_code": "17-3011.00",
+        "occupation_title": "Architectural and Civil Drafters",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14696,
+        "onetsoc_code": "17-3011.00",
+        "occupation_title": "Architectural and Civil Drafters",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14743,
+        "onetsoc_code": "17-3012.00",
+        "occupation_title": "Electrical and Electronics Drafters",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14774,
+        "onetsoc_code": "17-3012.00",
+        "occupation_title": "Electrical and Electronics Drafters",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14819,
+        "onetsoc_code": "17-3013.00",
+        "occupation_title": "Mechanical Drafters",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14862,
+        "onetsoc_code": "17-3021.00",
+        "occupation_title": "Aerospace Engineering and Operations Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14874,
+        "onetsoc_code": "17-3021.00",
+        "occupation_title": "Aerospace Engineering and Operations Technologists and Technicians",
+        "software_name": "Inventory software",
+        "element_name": "Inventory management software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14899,
+        "onetsoc_code": "17-3022.00",
+        "occupation_title": "Civil Engineering Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14912,
+        "onetsoc_code": "17-3022.00",
+        "occupation_title": "Civil Engineering Technologists and Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14933,
+        "onetsoc_code": "17-3023.00",
+        "occupation_title": "Electrical and Electronic Engineering Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14950,
+        "onetsoc_code": "17-3023.00",
+        "occupation_title": "Electrical and Electronic Engineering Technologists and Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14961,
+        "onetsoc_code": "17-3023.00",
+        "occupation_title": "Electrical and Electronic Engineering Technologists and Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 14971,
+        "onetsoc_code": "17-3023.00",
+        "occupation_title": "Electrical and Electronic Engineering Technologists and Technicians",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15027,
+        "onetsoc_code": "17-3024.00",
+        "occupation_title": "Electro-Mechanical and Mechatronics Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15070,
+        "onetsoc_code": "17-3024.01",
+        "occupation_title": "Robotics Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15079,
+        "onetsoc_code": "17-3024.01",
+        "occupation_title": "Robotics Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15121,
+        "onetsoc_code": "17-3025.00",
+        "occupation_title": "Environmental Engineering Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15127,
+        "onetsoc_code": "17-3025.00",
+        "occupation_title": "Environmental Engineering Technologists and Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15192,
+        "onetsoc_code": "17-3026.00",
+        "occupation_title": "Industrial Engineering Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15209,
+        "onetsoc_code": "17-3026.00",
+        "occupation_title": "Industrial Engineering Technologists and Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15221,
+        "onetsoc_code": "17-3026.00",
+        "occupation_title": "Industrial Engineering Technologists and Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15304,
+        "onetsoc_code": "17-3027.00",
+        "occupation_title": "Mechanical Engineering Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15357,
+        "onetsoc_code": "17-3028.00",
+        "occupation_title": "Calibration Technologists and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15372,
+        "onetsoc_code": "17-3029.01",
+        "occupation_title": "Non-Destructive Testing Specialists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15392,
+        "onetsoc_code": "17-3029.08",
+        "occupation_title": "Photonics Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15395,
+        "onetsoc_code": "17-3029.08",
+        "occupation_title": "Photonics Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15416,
+        "onetsoc_code": "17-3031.00",
+        "occupation_title": "Surveying and Mapping Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15432,
+        "onetsoc_code": "17-3031.00",
+        "occupation_title": "Surveying and Mapping Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15458,
+        "onetsoc_code": "17-3031.00",
+        "occupation_title": "Surveying and Mapping Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15467,
+        "onetsoc_code": "17-3031.00",
+        "occupation_title": "Surveying and Mapping Technicians",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15485,
+        "onetsoc_code": "17-3031.00",
+        "occupation_title": "Surveying and Mapping Technicians",
+        "software_name": "Modeling software",
+        "element_name": "Analytical or scientific software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15510,
+        "onetsoc_code": "19-1011.00",
+        "occupation_title": "Animal Scientists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15515,
+        "onetsoc_code": "19-1011.00",
+        "occupation_title": "Animal Scientists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15530,
+        "onetsoc_code": "19-1011.00",
+        "occupation_title": "Animal Scientists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15552,
+        "onetsoc_code": "19-1012.00",
+        "occupation_title": "Food Scientists and Technologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15560,
+        "onetsoc_code": "19-1013.00",
+        "occupation_title": "Soil and Plant Scientists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15584,
+        "onetsoc_code": "19-1013.00",
+        "occupation_title": "Soil and Plant Scientists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15626,
+        "onetsoc_code": "19-1021.00",
+        "occupation_title": "Biochemists and Biophysicists",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15651,
+        "onetsoc_code": "19-1021.00",
+        "occupation_title": "Biochemists and Biophysicists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15730,
+        "onetsoc_code": "19-1023.00",
+        "occupation_title": "Zoologists and Wildlife Biologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15805,
+        "onetsoc_code": "19-1029.01",
+        "occupation_title": "Bioinformatics Scientists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15866,
+        "onetsoc_code": "19-1029.02",
+        "occupation_title": "Molecular and Cellular Biologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15876,
+        "onetsoc_code": "19-1029.03",
+        "occupation_title": "Geneticists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15898,
+        "onetsoc_code": "19-1029.03",
+        "occupation_title": "Geneticists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15947,
+        "onetsoc_code": "19-1029.04",
+        "occupation_title": "Biologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 15965,
+        "onetsoc_code": "19-1031.00",
+        "occupation_title": "Conservation Scientists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16039,
+        "onetsoc_code": "19-1031.02",
+        "occupation_title": "Range Managers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16058,
+        "onetsoc_code": "19-1031.03",
+        "occupation_title": "Park Naturalists",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16077,
+        "onetsoc_code": "19-1032.00",
+        "occupation_title": "Foresters",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16094,
+        "onetsoc_code": "19-1041.00",
+        "occupation_title": "Epidemiologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16098,
+        "onetsoc_code": "19-1041.00",
+        "occupation_title": "Epidemiologists",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16118,
+        "onetsoc_code": "19-1041.00",
+        "occupation_title": "Epidemiologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16133,
+        "onetsoc_code": "19-1042.00",
+        "occupation_title": "Medical Scientists, Except Epidemiologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16156,
+        "onetsoc_code": "19-1042.00",
+        "occupation_title": "Medical Scientists, Except Epidemiologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16196,
+        "onetsoc_code": "19-2011.00",
+        "occupation_title": "Astronomers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16211,
+        "onetsoc_code": "19-2012.00",
+        "occupation_title": "Physicists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16319,
+        "onetsoc_code": "19-2021.00",
+        "occupation_title": "Atmospheric and Space Scientists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16372,
+        "onetsoc_code": "19-2031.00",
+        "occupation_title": "Chemists",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16388,
+        "onetsoc_code": "19-2031.00",
+        "occupation_title": "Chemists",
+        "software_name": "Modeling software",
+        "element_name": "Analytical or scientific software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16400,
+        "onetsoc_code": "19-2031.00",
+        "occupation_title": "Chemists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16443,
+        "onetsoc_code": "19-2032.00",
+        "occupation_title": "Materials Scientists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16454,
+        "onetsoc_code": "19-2041.00",
+        "occupation_title": "Environmental Scientists and Specialists, Including Health",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16463,
+        "onetsoc_code": "19-2041.00",
+        "occupation_title": "Environmental Scientists and Specialists, Including Health",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16477,
+        "onetsoc_code": "19-2041.00",
+        "occupation_title": "Environmental Scientists and Specialists, Including Health",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16486,
+        "onetsoc_code": "19-2041.00",
+        "occupation_title": "Environmental Scientists and Specialists, Including Health",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16529,
+        "onetsoc_code": "19-2041.01",
+        "occupation_title": "Climate Change Policy Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16542,
+        "onetsoc_code": "19-2041.02",
+        "occupation_title": "Environmental Restoration Planners",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16568,
+        "onetsoc_code": "19-2041.03",
+        "occupation_title": "Industrial Ecologists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16614,
+        "onetsoc_code": "19-2042.00",
+        "occupation_title": "Geoscientists, Except Hydrologists and Geographers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16669,
+        "onetsoc_code": "19-2042.00",
+        "occupation_title": "Geoscientists, Except Hydrologists and Geographers",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16751,
+        "onetsoc_code": "19-2043.00",
+        "occupation_title": "Hydrologists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16764,
+        "onetsoc_code": "19-2043.00",
+        "occupation_title": "Hydrologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16786,
+        "onetsoc_code": "19-2043.00",
+        "occupation_title": "Hydrologists",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16815,
+        "onetsoc_code": "19-2043.00",
+        "occupation_title": "Hydrologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 16976,
+        "onetsoc_code": "19-2099.01",
+        "occupation_title": "Remote Sensing Scientists and Technologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17029,
+        "onetsoc_code": "19-3011.00",
+        "occupation_title": "Economists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17095,
+        "onetsoc_code": "19-3022.00",
+        "occupation_title": "Survey Researchers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17105,
+        "onetsoc_code": "19-3022.00",
+        "occupation_title": "Survey Researchers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17124,
+        "onetsoc_code": "19-3022.00",
+        "occupation_title": "Survey Researchers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17146,
+        "onetsoc_code": "19-3022.00",
+        "occupation_title": "Survey Researchers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17193,
+        "onetsoc_code": "19-3032.00",
+        "occupation_title": "Industrial-Organizational Psychologists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17255,
+        "onetsoc_code": "19-3033.00",
+        "occupation_title": "Clinical and Counseling Psychologists",
+        "software_name": "Testing software",
+        "element_name": "Analytical or scientific software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17284,
+        "onetsoc_code": "19-3034.00",
+        "occupation_title": "School Psychologists",
+        "software_name": "Testing software",
+        "element_name": "Analytical or scientific software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17295,
+        "onetsoc_code": "19-3039.02",
+        "occupation_title": "Neuropsychologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17318,
+        "onetsoc_code": "19-3039.03",
+        "occupation_title": "Clinical Neuropsychologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17361,
+        "onetsoc_code": "19-3041.00",
+        "occupation_title": "Sociologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17386,
+        "onetsoc_code": "19-3051.00",
+        "occupation_title": "Urban and Regional Planners",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17396,
+        "onetsoc_code": "19-3051.00",
+        "occupation_title": "Urban and Regional Planners",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17400,
+        "onetsoc_code": "19-3051.00",
+        "occupation_title": "Urban and Regional Planners",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17410,
+        "onetsoc_code": "19-3051.00",
+        "occupation_title": "Urban and Regional Planners",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17461,
+        "onetsoc_code": "19-3091.00",
+        "occupation_title": "Anthropologists and Archeologists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17477,
+        "onetsoc_code": "19-3091.00",
+        "occupation_title": "Anthropologists and Archeologists",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17511,
+        "onetsoc_code": "19-3092.00",
+        "occupation_title": "Geographers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17543,
+        "onetsoc_code": "19-3092.00",
+        "occupation_title": "Geographers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17631,
+        "onetsoc_code": "19-3094.00",
+        "occupation_title": "Political Scientists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17643,
+        "onetsoc_code": "19-3099.01",
+        "occupation_title": "Transportation Planners",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17721,
+        "onetsoc_code": "19-4013.00",
+        "occupation_title": "Food Science Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17723,
+        "onetsoc_code": "19-4013.00",
+        "occupation_title": "Food Science Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17746,
+        "onetsoc_code": "19-4021.00",
+        "occupation_title": "Biological Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17751,
+        "onetsoc_code": "19-4021.00",
+        "occupation_title": "Biological Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17774,
+        "onetsoc_code": "19-4031.00",
+        "occupation_title": "Chemical Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17787,
+        "onetsoc_code": "19-4031.00",
+        "occupation_title": "Chemical Technicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17792,
+        "onetsoc_code": "19-4042.00",
+        "occupation_title": "Environmental Science and Protection Technicians, Including Health",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17794,
+        "onetsoc_code": "19-4042.00",
+        "occupation_title": "Environmental Science and Protection Technicians, Including Health",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17804,
+        "onetsoc_code": "19-4042.00",
+        "occupation_title": "Environmental Science and Protection Technicians, Including Health",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17822,
+        "onetsoc_code": "19-4043.00",
+        "occupation_title": "Geological Technicians, Except Hydrologic Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17825,
+        "onetsoc_code": "19-4043.00",
+        "occupation_title": "Geological Technicians, Except Hydrologic Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17879,
+        "onetsoc_code": "19-4051.00",
+        "occupation_title": "Nuclear Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17912,
+        "onetsoc_code": "19-4061.00",
+        "occupation_title": "Social Science Research Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17915,
+        "onetsoc_code": "19-4061.00",
+        "occupation_title": "Social Science Research Assistants",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17931,
+        "onetsoc_code": "19-4061.00",
+        "occupation_title": "Social Science Research Assistants",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17950,
+        "onetsoc_code": "19-4071.00",
+        "occupation_title": "Forest and Conservation Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 17988,
+        "onetsoc_code": "19-4092.00",
+        "occupation_title": "Forensic Science Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18016,
+        "onetsoc_code": "19-4099.01",
+        "occupation_title": "Quality Control Analysts",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18074,
+        "onetsoc_code": "19-4099.03",
+        "occupation_title": "Remote Sensing Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18112,
+        "onetsoc_code": "19-4099.03",
+        "occupation_title": "Remote Sensing Technicians",
+        "software_name": "Magellan Firmware",
+        "element_name": "Operating system software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18138,
+        "onetsoc_code": "19-4099.03",
+        "occupation_title": "Remote Sensing Technicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18157,
+        "onetsoc_code": "19-5011.00",
+        "occupation_title": "Occupational Health and Safety Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18180,
+        "onetsoc_code": "19-5012.00",
+        "occupation_title": "Occupational Health and Safety Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18182,
+        "onetsoc_code": "19-5012.00",
+        "occupation_title": "Occupational Health and Safety Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18208,
+        "onetsoc_code": "21-1011.00",
+        "occupation_title": "Substance Abuse and Behavioral Disorder Counselors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18254,
+        "onetsoc_code": "21-1012.00",
+        "occupation_title": "Educational, Guidance, and Career Counselors and Advisors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18286,
+        "onetsoc_code": "21-1012.00",
+        "occupation_title": "Educational, Guidance, and Career Counselors and Advisors",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18335,
+        "onetsoc_code": "21-1014.00",
+        "occupation_title": "Mental Health Counselors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18348,
+        "onetsoc_code": "21-1014.00",
+        "occupation_title": "Mental Health Counselors",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18397,
+        "onetsoc_code": "21-1022.00",
+        "occupation_title": "Healthcare Social Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18424,
+        "onetsoc_code": "21-1023.00",
+        "occupation_title": "Mental Health and Substance Abuse Social Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18484,
+        "onetsoc_code": "21-1093.00",
+        "occupation_title": "Social and Human Service Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18523,
+        "onetsoc_code": "21-2021.00",
+        "occupation_title": "Directors, Religious Activities and Education",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18723,
+        "onetsoc_code": "23-1022.00",
+        "occupation_title": "Arbitrators, Mediators, and Conciliators",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18758,
+        "onetsoc_code": "23-2011.00",
+        "occupation_title": "Paralegals and Legal Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18885,
+        "onetsoc_code": "25-1011.00",
+        "occupation_title": "Business Teachers, Postsecondary",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18902,
+        "onetsoc_code": "25-1021.00",
+        "occupation_title": "Computer Science Teachers, Postsecondary",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18967,
+        "onetsoc_code": "25-1031.00",
+        "occupation_title": "Architecture Teachers, Postsecondary",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 18995,
+        "onetsoc_code": "25-1032.00",
+        "occupation_title": "Engineering Teachers, Postsecondary",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19029,
+        "onetsoc_code": "25-1041.00",
+        "occupation_title": "Agricultural Sciences Teachers, Postsecondary",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19068,
+        "onetsoc_code": "25-1042.00",
+        "occupation_title": "Biological Science Teachers, Postsecondary",
+        "software_name": "Modeling software",
+        "element_name": "Analytical or scientific software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19194,
+        "onetsoc_code": "25-1053.00",
+        "occupation_title": "Environmental Science Teachers, Postsecondary",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19217,
+        "onetsoc_code": "25-1054.00",
+        "occupation_title": "Physics Teachers, Postsecondary",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19347,
+        "onetsoc_code": "25-1063.00",
+        "occupation_title": "Economics Teachers, Postsecondary",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19417,
+        "onetsoc_code": "25-1065.00",
+        "occupation_title": "Political Science Teachers, Postsecondary",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19458,
+        "onetsoc_code": "25-1066.00",
+        "occupation_title": "Psychology Teachers, Postsecondary",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19487,
+        "onetsoc_code": "25-1067.00",
+        "occupation_title": "Sociology Teachers, Postsecondary",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19559,
+        "onetsoc_code": "25-1081.00",
+        "occupation_title": "Education Teachers, Postsecondary",
+        "software_name": "Editing software",
+        "element_name": "Word processing software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19843,
+        "onetsoc_code": "25-1125.00",
+        "occupation_title": "History Teachers, Postsecondary",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 19995,
+        "onetsoc_code": "25-2021.00",
+        "occupation_title": "Elementary School Teachers, Except Special Education",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20117,
+        "onetsoc_code": "25-2023.00",
+        "occupation_title": "Career/Technical Education Teachers, Middle School",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20285,
+        "onetsoc_code": "25-2059.01",
+        "occupation_title": "Adapted Physical Education Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20301,
+        "onetsoc_code": "25-3011.00",
+        "occupation_title": "Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",
+        "software_name": "Educational software",
+        "element_name": "Computer based training software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20322,
+        "onetsoc_code": "25-3021.00",
+        "occupation_title": "Self-Enrichment Teachers",
+        "software_name": "Educational software",
+        "element_name": "Computer based training software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20355,
+        "onetsoc_code": "25-3041.00",
+        "occupation_title": "Tutors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20387,
+        "onetsoc_code": "25-4011.00",
+        "occupation_title": "Archivists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20391,
+        "onetsoc_code": "25-4011.00",
+        "occupation_title": "Archivists",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20414,
+        "onetsoc_code": "25-4012.00",
+        "occupation_title": "Curators",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20417,
+        "onetsoc_code": "25-4012.00",
+        "occupation_title": "Curators",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20425,
+        "onetsoc_code": "25-4012.00",
+        "occupation_title": "Curators",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20441,
+        "onetsoc_code": "25-4012.00",
+        "occupation_title": "Curators",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20455,
+        "onetsoc_code": "25-4013.00",
+        "occupation_title": "Museum Technicians and Conservators",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20478,
+        "onetsoc_code": "25-4022.00",
+        "occupation_title": "Librarians and Media Collections Specialists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20486,
+        "onetsoc_code": "25-4022.00",
+        "occupation_title": "Librarians and Media Collections Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20498,
+        "onetsoc_code": "25-4022.00",
+        "occupation_title": "Librarians and Media Collections Specialists",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20553,
+        "onetsoc_code": "25-4031.00",
+        "occupation_title": "Library Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 20839,
+        "onetsoc_code": "27-1013.00",
+        "occupation_title": "Fine Artists, Including Painters, Sculptors, and Illustrators",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21022,
+        "onetsoc_code": "27-1021.00",
+        "occupation_title": "Commercial and Industrial Designers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21131,
+        "onetsoc_code": "27-1024.00",
+        "occupation_title": "Graphic Designers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21197,
+        "onetsoc_code": "27-1025.00",
+        "occupation_title": "Interior Designers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21225,
+        "onetsoc_code": "27-1026.00",
+        "occupation_title": "Merchandise Displayers and Window Trimmers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21228,
+        "onetsoc_code": "27-1026.00",
+        "occupation_title": "Merchandise Displayers and Window Trimmers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21253,
+        "onetsoc_code": "27-1027.00",
+        "occupation_title": "Set and Exhibit Designers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21261,
+        "onetsoc_code": "27-1027.00",
+        "occupation_title": "Set and Exhibit Designers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21399,
+        "onetsoc_code": "27-2012.04",
+        "occupation_title": "Talent Directors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21460,
+        "onetsoc_code": "27-2021.00",
+        "occupation_title": "Athletes and Sports Competitors",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21504,
+        "onetsoc_code": "27-2023.00",
+        "occupation_title": "Umpires, Referees, and Other Sports Officials",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21658,
+        "onetsoc_code": "27-3011.00",
+        "occupation_title": "Broadcast Announcers and Radio Disc Jockeys",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21685,
+        "onetsoc_code": "27-3023.00",
+        "occupation_title": "News Analysts, Reporters, and Journalists",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21740,
+        "onetsoc_code": "27-3031.00",
+        "occupation_title": "Public Relations Specialists",
+        "software_name": "Google",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 21851,
+        "onetsoc_code": "27-3042.00",
+        "occupation_title": "Technical Writers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 22084,
+        "onetsoc_code": "27-4012.00",
+        "occupation_title": "Broadcast Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 22109,
+        "onetsoc_code": "27-4014.00",
+        "occupation_title": "Sound Engineering Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 22132,
+        "onetsoc_code": "27-4015.00",
+        "occupation_title": "Lighting Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 22370,
+        "onetsoc_code": "29-1031.00",
+        "occupation_title": "Dietitians and Nutritionists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 22374,
+        "onetsoc_code": "29-1031.00",
+        "occupation_title": "Dietitians and Nutritionists",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 22550,
+        "onetsoc_code": "29-1122.01",
+        "occupation_title": "Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 22610,
+        "onetsoc_code": "29-1126.00",
+        "occupation_title": "Respiratory Therapists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 22705,
+        "onetsoc_code": "29-1141.00",
+        "occupation_title": "Registered Nurses",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23150,
+        "onetsoc_code": "29-1222.00",
+        "occupation_title": "Physicians, Pathologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23430,
+        "onetsoc_code": "29-1229.05",
+        "occupation_title": "Preventive Medicine Physicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23445,
+        "onetsoc_code": "29-1229.05",
+        "occupation_title": "Preventive Medicine Physicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23598,
+        "onetsoc_code": "29-2011.00",
+        "occupation_title": "Medical and Clinical Laboratory Technologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23696,
+        "onetsoc_code": "29-2012.00",
+        "occupation_title": "Medical and Clinical Laboratory Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23733,
+        "onetsoc_code": "29-2031.00",
+        "occupation_title": "Cardiovascular Technologists and Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23751,
+        "onetsoc_code": "29-2032.00",
+        "occupation_title": "Diagnostic Medical Sonographers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23789,
+        "onetsoc_code": "29-2034.00",
+        "occupation_title": "Radiologic Technologists and Technicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23848,
+        "onetsoc_code": "29-2043.00",
+        "occupation_title": "Paramedics",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23880,
+        "onetsoc_code": "29-2052.00",
+        "occupation_title": "Pharmacy Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23910,
+        "onetsoc_code": "29-2055.00",
+        "occupation_title": "Surgical Technologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 23914,
+        "onetsoc_code": "29-2055.00",
+        "occupation_title": "Surgical Technologists",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24007,
+        "onetsoc_code": "29-2072.00",
+        "occupation_title": "Medical Records Specialists",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24060,
+        "onetsoc_code": "29-2072.00",
+        "occupation_title": "Medical Records Specialists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24088,
+        "onetsoc_code": "29-2081.00",
+        "occupation_title": "Opticians, Dispensing",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24105,
+        "onetsoc_code": "29-2091.00",
+        "occupation_title": "Orthotists and Prosthetists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24137,
+        "onetsoc_code": "29-2099.01",
+        "occupation_title": "Neurodiagnostic Technologists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24150,
+        "onetsoc_code": "29-2099.01",
+        "occupation_title": "Neurodiagnostic Technologists",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24155,
+        "onetsoc_code": "29-2099.05",
+        "occupation_title": "Ophthalmic Medical Technologists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24178,
+        "onetsoc_code": "29-2099.08",
+        "occupation_title": "Patient Representatives",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24241,
+        "onetsoc_code": "29-9021.00",
+        "occupation_title": "Health Information Technologists and Medical Registrars",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24293,
+        "onetsoc_code": "29-9021.00",
+        "occupation_title": "Health Information Technologists and Medical Registrars",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24320,
+        "onetsoc_code": "29-9091.00",
+        "occupation_title": "Athletic Trainers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24339,
+        "onetsoc_code": "29-9092.00",
+        "occupation_title": "Genetic Counselors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24446,
+        "onetsoc_code": "31-2011.00",
+        "occupation_title": "Occupational Therapy Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24454,
+        "onetsoc_code": "31-2011.00",
+        "occupation_title": "Occupational Therapy Assistants",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24545,
+        "onetsoc_code": "31-9092.00",
+        "occupation_title": "Medical Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24573,
+        "onetsoc_code": "31-9093.00",
+        "occupation_title": "Medical Equipment Preparers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24596,
+        "onetsoc_code": "31-9094.00",
+        "occupation_title": "Medical Transcriptionists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24632,
+        "onetsoc_code": "31-9095.00",
+        "occupation_title": "Pharmacy Aides",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24737,
+        "onetsoc_code": "33-1021.00",
+        "occupation_title": "First-Line Supervisors of Firefighting and Prevention Workers",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24795,
+        "onetsoc_code": "33-2022.00",
+        "occupation_title": "Forest Fire Inspectors and Prevention Specialists",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24857,
+        "onetsoc_code": "33-3021.00",
+        "occupation_title": "Detectives and Criminal Investigators",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24881,
+        "onetsoc_code": "33-3021.02",
+        "occupation_title": "Police Identification and Records Officers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24931,
+        "onetsoc_code": "33-3021.06",
+        "occupation_title": "Intelligence Analysts",
+        "software_name": "Google",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24959,
+        "onetsoc_code": "33-3021.06",
+        "occupation_title": "Intelligence Analysts",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24963,
+        "onetsoc_code": "33-3021.06",
+        "occupation_title": "Intelligence Analysts",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24986,
+        "onetsoc_code": "33-3031.00",
+        "occupation_title": "Fish and Game Wardens",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 24988,
+        "onetsoc_code": "33-3031.00",
+        "occupation_title": "Fish and Game Wardens",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25012,
+        "onetsoc_code": "33-3051.00",
+        "occupation_title": "Police and Sheriff's Patrol Officers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25064,
+        "onetsoc_code": "33-9011.00",
+        "occupation_title": "Animal Control Workers",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25138,
+        "onetsoc_code": "33-9099.02",
+        "occupation_title": "Retail Loss Prevention Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25362,
+        "onetsoc_code": "37-2021.00",
+        "occupation_title": "Pest Control Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25422,
+        "onetsoc_code": "39-2011.00",
+        "occupation_title": "Animal Trainers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25433,
+        "onetsoc_code": "39-2011.00",
+        "occupation_title": "Animal Trainers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25469,
+        "onetsoc_code": "39-3021.00",
+        "occupation_title": "Motion Picture Projectionists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25487,
+        "onetsoc_code": "39-3091.00",
+        "occupation_title": "Amusement and Recreation Attendants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25495,
+        "onetsoc_code": "39-3092.00",
+        "occupation_title": "Costume Attendants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25616,
+        "onetsoc_code": "39-6012.00",
+        "occupation_title": "Concierges",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25662,
+        "onetsoc_code": "39-9011.00",
+        "occupation_title": "Childcare Workers",
+        "software_name": "Educational software",
+        "element_name": "Computer based training software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25672,
+        "onetsoc_code": "39-9011.01",
+        "occupation_title": "Nannies",
+        "software_name": "Educational software",
+        "element_name": "Computer based training software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25701,
+        "onetsoc_code": "39-9032.00",
+        "occupation_title": "Recreation Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25803,
+        "onetsoc_code": "41-1011.00",
+        "occupation_title": "First-Line Supervisors of Retail Sales Workers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25864,
+        "onetsoc_code": "41-2011.00",
+        "occupation_title": "Cashiers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25875,
+        "onetsoc_code": "41-2021.00",
+        "occupation_title": "Counter and Rental Clerks",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25907,
+        "onetsoc_code": "41-2031.00",
+        "occupation_title": "Retail Salespersons",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25915,
+        "onetsoc_code": "41-2031.00",
+        "occupation_title": "Retail Salespersons",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 25952,
+        "onetsoc_code": "41-2031.00",
+        "occupation_title": "Retail Salespersons",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26085,
+        "onetsoc_code": "41-3031.00",
+        "occupation_title": "Securities, Commodities, and Financial Services Sales Agents",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26108,
+        "onetsoc_code": "41-3031.00",
+        "occupation_title": "Securities, Commodities, and Financial Services Sales Agents",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26112,
+        "onetsoc_code": "41-3031.00",
+        "occupation_title": "Securities, Commodities, and Financial Services Sales Agents",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26222,
+        "onetsoc_code": "41-4011.00",
+        "occupation_title": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26223,
+        "onetsoc_code": "41-4011.00",
+        "occupation_title": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26239,
+        "onetsoc_code": "41-4011.07",
+        "occupation_title": "Solar Sales Representatives and Assessors",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26271,
+        "onetsoc_code": "41-4012.00",
+        "occupation_title": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26283,
+        "onetsoc_code": "41-4012.00",
+        "occupation_title": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26359,
+        "onetsoc_code": "41-4012.00",
+        "occupation_title": "Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26556,
+        "onetsoc_code": "41-9031.00",
+        "occupation_title": "Sales Engineers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26573,
+        "onetsoc_code": "41-9031.00",
+        "occupation_title": "Sales Engineers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26610,
+        "onetsoc_code": "41-9031.00",
+        "occupation_title": "Sales Engineers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26616,
+        "onetsoc_code": "41-9031.00",
+        "occupation_title": "Sales Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26668,
+        "onetsoc_code": "43-1011.00",
+        "occupation_title": "First-Line Supervisors of Office and Administrative Support Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26725,
+        "onetsoc_code": "43-1011.00",
+        "occupation_title": "First-Line Supervisors of Office and Administrative Support Workers",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26814,
+        "onetsoc_code": "43-3021.00",
+        "occupation_title": "Billing and Posting Clerks",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26893,
+        "onetsoc_code": "43-3031.00",
+        "occupation_title": "Bookkeeping, Accounting, and Auditing Clerks",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 26948,
+        "onetsoc_code": "43-3031.00",
+        "occupation_title": "Bookkeeping, Accounting, and Auditing Clerks",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27026,
+        "onetsoc_code": "43-3051.00",
+        "occupation_title": "Payroll and Timekeeping Clerks",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27063,
+        "onetsoc_code": "43-3061.00",
+        "occupation_title": "Procurement Clerks",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27104,
+        "onetsoc_code": "43-4011.00",
+        "occupation_title": "Brokerage Clerks",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27117,
+        "onetsoc_code": "43-4021.00",
+        "occupation_title": "Correspondence Clerks",
+        "software_name": "Imaging software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27186,
+        "onetsoc_code": "43-4051.00",
+        "occupation_title": "Customer Service Representatives",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27244,
+        "onetsoc_code": "43-4051.00",
+        "occupation_title": "Customer Service Representatives",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27339,
+        "onetsoc_code": "43-4111.00",
+        "occupation_title": "Interviewers, Except Eligibility and Loan",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27353,
+        "onetsoc_code": "43-4121.00",
+        "occupation_title": "Library Assistants, Clerical",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27432,
+        "onetsoc_code": "43-4161.00",
+        "occupation_title": "Human Resources Assistants, Except Payroll and Timekeeping",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27455,
+        "onetsoc_code": "43-4161.00",
+        "occupation_title": "Human Resources Assistants, Except Payroll and Timekeeping",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27474,
+        "onetsoc_code": "43-4171.00",
+        "occupation_title": "Receptionists and Information Clerks",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27525,
+        "onetsoc_code": "43-5011.00",
+        "occupation_title": "Cargo and Freight Agents",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27591,
+        "onetsoc_code": "43-5032.00",
+        "occupation_title": "Dispatchers, Except Police, Fire, and Ambulance",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27622,
+        "onetsoc_code": "43-5041.00",
+        "occupation_title": "Meter Readers, Utilities",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27682,
+        "onetsoc_code": "43-5061.00",
+        "occupation_title": "Production, Planning, and Expediting Clerks",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27734,
+        "onetsoc_code": "43-5061.00",
+        "occupation_title": "Production, Planning, and Expediting Clerks",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27817,
+        "onetsoc_code": "43-5111.00",
+        "occupation_title": "Weighers, Measurers, Checkers, and Samplers, Recordkeeping",
+        "software_name": "Inventory software",
+        "element_name": "Inventory management software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27845,
+        "onetsoc_code": "43-6011.00",
+        "occupation_title": "Executive Secretaries and Executive Administrative Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27861,
+        "onetsoc_code": "43-6011.00",
+        "occupation_title": "Executive Secretaries and Executive Administrative Assistants",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27893,
+        "onetsoc_code": "43-6011.00",
+        "occupation_title": "Executive Secretaries and Executive Administrative Assistants",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27931,
+        "onetsoc_code": "43-6012.00",
+        "occupation_title": "Legal Secretaries and Administrative Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27973,
+        "onetsoc_code": "43-6013.00",
+        "occupation_title": "Medical Secretaries and Administrative Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 27982,
+        "onetsoc_code": "43-6013.00",
+        "occupation_title": "Medical Secretaries and Administrative Assistants",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28042,
+        "onetsoc_code": "43-6014.00",
+        "occupation_title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28112,
+        "onetsoc_code": "43-6014.00",
+        "occupation_title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28143,
+        "onetsoc_code": "43-9021.00",
+        "occupation_title": "Data Entry Keyers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28184,
+        "onetsoc_code": "43-9022.00",
+        "occupation_title": "Word Processors and Typists",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28224,
+        "onetsoc_code": "43-9031.00",
+        "occupation_title": "Desktop Publishers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28232,
+        "onetsoc_code": "43-9031.00",
+        "occupation_title": "Desktop Publishers",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28282,
+        "onetsoc_code": "43-9041.00",
+        "occupation_title": "Insurance Claims and Policy Processing Clerks",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28328,
+        "onetsoc_code": "43-9061.00",
+        "occupation_title": "Office Clerks, General",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28363,
+        "onetsoc_code": "43-9061.00",
+        "occupation_title": "Office Clerks, General",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28436,
+        "onetsoc_code": "43-9111.00",
+        "occupation_title": "Statistical Assistants",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28460,
+        "onetsoc_code": "43-9111.00",
+        "occupation_title": "Statistical Assistants",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28476,
+        "onetsoc_code": "45-1011.00",
+        "occupation_title": "First-Line Supervisors of Farming, Fishing, and Forestry Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28480,
+        "onetsoc_code": "45-1011.00",
+        "occupation_title": "First-Line Supervisors of Farming, Fishing, and Forestry Workers",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28569,
+        "onetsoc_code": "45-4011.00",
+        "occupation_title": "Forest and Conservation Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28616,
+        "onetsoc_code": "47-1011.00",
+        "occupation_title": "First-Line Supervisors of Construction Trades and Extraction Workers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28618,
+        "onetsoc_code": "47-1011.00",
+        "occupation_title": "First-Line Supervisors of Construction Trades and Extraction Workers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28637,
+        "onetsoc_code": "47-1011.03",
+        "occupation_title": "Solar Energy Installation Managers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28643,
+        "onetsoc_code": "47-1011.03",
+        "occupation_title": "Solar Energy Installation Managers",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28645,
+        "onetsoc_code": "47-1011.03",
+        "occupation_title": "Solar Energy Installation Managers",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28666,
+        "onetsoc_code": "47-2011.00",
+        "occupation_title": "Boilermakers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28713,
+        "onetsoc_code": "47-2041.00",
+        "occupation_title": "Carpet Installers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28784,
+        "onetsoc_code": "47-2071.00",
+        "occupation_title": "Paving, Surfacing, and Tamping Equipment Operators",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28824,
+        "onetsoc_code": "47-2111.00",
+        "occupation_title": "Electricians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28828,
+        "onetsoc_code": "47-2111.00",
+        "occupation_title": "Electricians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28903,
+        "onetsoc_code": "47-2152.00",
+        "occupation_title": "Plumbers, Pipefitters, and Steamfitters",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 28940,
+        "onetsoc_code": "47-2152.04",
+        "occupation_title": "Solar Thermal Installers and Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29002,
+        "onetsoc_code": "47-2211.00",
+        "occupation_title": "Sheet Metal Workers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29102,
+        "onetsoc_code": "47-4011.00",
+        "occupation_title": "Construction and Building Inspectors",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29104,
+        "onetsoc_code": "47-4011.00",
+        "occupation_title": "Construction and Building Inspectors",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29135,
+        "onetsoc_code": "47-4011.01",
+        "occupation_title": "Energy Auditors",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29147,
+        "onetsoc_code": "47-4011.01",
+        "occupation_title": "Energy Auditors",
+        "software_name": "Esri ArcGIS",
+        "element_name": "Geographic information system",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29177,
+        "onetsoc_code": "47-4011.01",
+        "occupation_title": "Energy Auditors",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29199,
+        "onetsoc_code": "47-4031.00",
+        "occupation_title": "Fence Erectors",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29206,
+        "onetsoc_code": "47-4041.00",
+        "occupation_title": "Hazardous Materials Removal Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29216,
+        "onetsoc_code": "47-4051.00",
+        "occupation_title": "Highway Maintenance Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29232,
+        "onetsoc_code": "47-4091.00",
+        "occupation_title": "Segmental Pavers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29243,
+        "onetsoc_code": "47-4099.03",
+        "occupation_title": "Weatherization Installers and Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29298,
+        "onetsoc_code": "47-5032.00",
+        "occupation_title": "Explosives Workers, Ordnance Handling Experts, and Blasters",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29329,
+        "onetsoc_code": "47-5051.00",
+        "occupation_title": "Rock Splitters, Quarry",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29362,
+        "onetsoc_code": "49-1011.00",
+        "occupation_title": "First-Line Supervisors of Mechanics, Installers, and Repairers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29367,
+        "onetsoc_code": "49-1011.00",
+        "occupation_title": "First-Line Supervisors of Mechanics, Installers, and Repairers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29400,
+        "onetsoc_code": "49-2011.00",
+        "occupation_title": "Computer, Automated Teller, and Office Machine Repairers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29454,
+        "onetsoc_code": "49-2022.00",
+        "occupation_title": "Telecommunications Equipment Installers and Repairers, Except Line Installers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29470,
+        "onetsoc_code": "49-2091.00",
+        "occupation_title": "Avionics Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29488,
+        "onetsoc_code": "49-2092.00",
+        "occupation_title": "Electric Motor, Power Tool, and Related Repairers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29505,
+        "onetsoc_code": "49-2093.00",
+        "occupation_title": "Electrical and Electronics Installers and Repairers, Transportation Equipment",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29518,
+        "onetsoc_code": "49-2094.00",
+        "occupation_title": "Electrical and Electronics Repairers, Commercial and Industrial Equipment",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29521,
+        "onetsoc_code": "49-2094.00",
+        "occupation_title": "Electrical and Electronics Repairers, Commercial and Industrial Equipment",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29531,
+        "onetsoc_code": "49-2095.00",
+        "occupation_title": "Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29559,
+        "onetsoc_code": "49-2098.00",
+        "occupation_title": "Security and Fire Alarm Systems Installers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29619,
+        "onetsoc_code": "49-3023.00",
+        "occupation_title": "Automotive Service Technicians and Mechanics",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29646,
+        "onetsoc_code": "49-3031.00",
+        "occupation_title": "Bus and Truck Mechanics and Diesel Engine Specialists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29651,
+        "onetsoc_code": "49-3031.00",
+        "occupation_title": "Bus and Truck Mechanics and Diesel Engine Specialists",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29669,
+        "onetsoc_code": "49-3042.00",
+        "occupation_title": "Mobile Heavy Equipment Mechanics, Except Engines",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29751,
+        "onetsoc_code": "49-9012.00",
+        "occupation_title": "Control and Valve Installers and Repairers, Except Mechanical Door",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29775,
+        "onetsoc_code": "49-9021.00",
+        "occupation_title": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29781,
+        "onetsoc_code": "49-9021.00",
+        "occupation_title": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29784,
+        "onetsoc_code": "49-9021.00",
+        "occupation_title": "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29827,
+        "onetsoc_code": "49-9043.00",
+        "occupation_title": "Maintenance Workers, Machinery",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29837,
+        "onetsoc_code": "49-9044.00",
+        "occupation_title": "Millwrights",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29861,
+        "onetsoc_code": "49-9052.00",
+        "occupation_title": "Telecommunications Line Installers and Repairers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29913,
+        "onetsoc_code": "49-9071.00",
+        "occupation_title": "Maintenance and Repair Workers, General",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29919,
+        "onetsoc_code": "49-9071.00",
+        "occupation_title": "Maintenance and Repair Workers, General",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29979,
+        "onetsoc_code": "49-9094.00",
+        "occupation_title": "Locksmiths and Safe Repairers",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 29992,
+        "onetsoc_code": "49-9096.00",
+        "occupation_title": "Riggers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30017,
+        "onetsoc_code": "49-9099.01",
+        "occupation_title": "Geothermal Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30033,
+        "onetsoc_code": "51-1011.00",
+        "occupation_title": "First-Line Supervisors of Production and Operating Workers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30036,
+        "onetsoc_code": "51-1011.00",
+        "occupation_title": "First-Line Supervisors of Production and Operating Workers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30101,
+        "onetsoc_code": "51-2023.00",
+        "occupation_title": "Electromechanical Equipment Assemblers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30130,
+        "onetsoc_code": "51-2092.00",
+        "occupation_title": "Team Assemblers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30183,
+        "onetsoc_code": "51-3093.00",
+        "occupation_title": "Food Cooking Machine Operators and Tenders",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30197,
+        "onetsoc_code": "51-4031.00",
+        "occupation_title": "Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30213,
+        "onetsoc_code": "51-4033.00",
+        "occupation_title": "Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30225,
+        "onetsoc_code": "51-4035.00",
+        "occupation_title": "Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30243,
+        "onetsoc_code": "51-4041.00",
+        "occupation_title": "Machinists",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30290,
+        "onetsoc_code": "51-4062.00",
+        "occupation_title": "Patternmakers, Metal and Plastic",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30295,
+        "onetsoc_code": "51-4071.00",
+        "occupation_title": "Foundry Mold and Coremakers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30311,
+        "onetsoc_code": "51-4081.00",
+        "occupation_title": "Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30320,
+        "onetsoc_code": "51-4111.00",
+        "occupation_title": "Tool and Die Makers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30378,
+        "onetsoc_code": "51-4192.00",
+        "occupation_title": "Layout Workers, Metal and Plastic",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30386,
+        "onetsoc_code": "51-4193.00",
+        "occupation_title": "Plating Machine Setters, Operators, and Tenders, Metal and Plastic",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30436,
+        "onetsoc_code": "51-5112.00",
+        "occupation_title": "Printing Press Operators",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30524,
+        "onetsoc_code": "51-6062.00",
+        "occupation_title": "Textile Cutting Machine Setters, Operators, and Tenders",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30554,
+        "onetsoc_code": "51-6092.00",
+        "occupation_title": "Fabric and Apparel Patternmakers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30561,
+        "onetsoc_code": "51-6093.00",
+        "occupation_title": "Upholsterers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30569,
+        "onetsoc_code": "51-7011.00",
+        "occupation_title": "Cabinetmakers and Bench Carpenters",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30587,
+        "onetsoc_code": "51-7032.00",
+        "occupation_title": "Patternmakers, Wood",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30607,
+        "onetsoc_code": "51-7042.00",
+        "occupation_title": "Woodworking Machine Setters, Operators, and Tenders, Except Sawing",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30709,
+        "onetsoc_code": "51-8021.00",
+        "occupation_title": "Stationary Engineers and Boiler Operators",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30711,
+        "onetsoc_code": "51-8021.00",
+        "occupation_title": "Stationary Engineers and Boiler Operators",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30723,
+        "onetsoc_code": "51-8031.00",
+        "occupation_title": "Water and Wastewater Treatment Plant and System Operators",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30771,
+        "onetsoc_code": "51-8099.01",
+        "occupation_title": "Biofuels Processing Technicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30825,
+        "onetsoc_code": "51-9061.00",
+        "occupation_title": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30834,
+        "onetsoc_code": "51-9061.00",
+        "occupation_title": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30854,
+        "onetsoc_code": "51-9061.00",
+        "occupation_title": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30892,
+        "onetsoc_code": "51-9081.00",
+        "occupation_title": "Dental Laboratory Technicians",
+        "software_name": "Graphics software",
+        "element_name": "Graphics or photo imaging software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30908,
+        "onetsoc_code": "51-9082.00",
+        "occupation_title": "Medical Appliance Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30953,
+        "onetsoc_code": "51-9141.00",
+        "occupation_title": "Semiconductor Processing Technicians",
+        "software_name": "Database software",
+        "element_name": "Database user interface and query software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 30989,
+        "onetsoc_code": "51-9161.00",
+        "occupation_title": "Computer Numerically Controlled Tool Operators",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31049,
+        "onetsoc_code": "51-9162.00",
+        "occupation_title": "Computer Numerically Controlled Tool Programmers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31187,
+        "onetsoc_code": "51-9198.00",
+        "occupation_title": "Helpers--Production Workers",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31244,
+        "onetsoc_code": "53-1043.00",
+        "occupation_title": "First-Line Supervisors of Material-Moving Machine and Vehicle Operators",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31299,
+        "onetsoc_code": "53-2011.00",
+        "occupation_title": "Airline Pilots, Copilots, and Flight Engineers",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31391,
+        "onetsoc_code": "53-3011.00",
+        "occupation_title": "Ambulance Drivers and Attendants, Except Emergency Medical Technicians",
+        "software_name": "Mapping software",
+        "element_name": "Map creation software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31576,
+        "onetsoc_code": "53-6011.00",
+        "occupation_title": "Bridge and Lock Tenders",
+        "software_name": "Oracle PeopleSoft",
+        "element_name": "Enterprise resource planning ERP software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31609,
+        "onetsoc_code": "53-6041.00",
+        "occupation_title": "Traffic Technicians",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31628,
+        "onetsoc_code": "53-6041.00",
+        "occupation_title": "Traffic Technicians",
+        "software_name": "R",
+        "element_name": "Object or component oriented development software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31704,
+        "onetsoc_code": "53-7051.00",
+        "occupation_title": "Industrial Truck and Tractor Operators",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31726,
+        "onetsoc_code": "53-7062.00",
+        "occupation_title": "Laborers and Freight, Stock, and Material Movers, Hand",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    },
+    {
+        "record_index": 31754,
+        "onetsoc_code": "53-7064.00",
+        "occupation_title": "Packers and Packagers, Hand",
+        "software_name": "Autodesk AutoCAD",
+        "element_name": "Computer aided design CAD software",
+        "graph_match_status": "not_found"
+    }
+]

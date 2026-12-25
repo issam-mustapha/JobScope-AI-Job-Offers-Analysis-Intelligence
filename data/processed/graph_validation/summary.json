@@ -1,0 +1,10 @@
+{
+    "source": "D:\\master IAC s3\\Text_meaning\\JobScope_AI\\JobScope-AI\\data\\processed\\onet_software_skills_graph.json",
+    "total_records": 31821,
+    "matched_records": 31179,
+    "unmatched_records": 642,
+    "match_rate_percent": 97.98,
+    "unique_software_names": 8751,
+    "unique_unmatched_software_names": 19,
+    "software_names_with_multiple_rdf_resources": 151
+}
