@@ -1,0 +1,31 @@
+{
+    "summary": {
+        "total_questions": 1,
+        "successful_questions": 1,
+        "top_k": 5,
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "coverage": 1.0
+    },
+    "details": [
+        {
+            "question": "Which software skills are associated with Chief Executives?",
+            "type": "occupation",
+            "expected": [
+                "Adobe Acrobat"
+            ],
+            "retrieved": [
+                "Adobe Acrobat",
+                "AdSense Tracker",
+                "Atlassian JIRA",
+                "Blackbaud The Raiser's Edge",
+                "ComputerEase construction accounting software"
+            ],
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "reciprocal_rank": 1.0,
+            "status": "success"
+        }
+    ]
+}

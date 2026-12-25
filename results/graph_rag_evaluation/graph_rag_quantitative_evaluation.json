@@ -1,0 +1,2485 @@
+{
+    "configuration": {
+        "top_k": 10,
+        "number_of_questions": 90,
+        "reference_dataset": "D:\\master IAC s3\\Text_meaning\\JobScope_AI\\JobScope-AI\\data\\corpus_B\\software_occupation_ground_truth.json",
+        "evaluation_unit": "occupation"
+    },
+    "summary": {
+        "macro_precision_at_k": 0.127778,
+        "macro_recall_at_k": 0.957407,
+        "macro_f1_at_k": 0.220888,
+        "micro_precision_at_k": 0.127778,
+        "micro_recall_at_k": 0.942623,
+        "micro_f1_at_k": 0.225049,
+        "mrr": 0.426086,
+        "coverage": 1.0,
+        "total_expected_software": 122,
+        "total_relevant_retrieved": 115,
+        "questions_with_results": 90
+    },
+    "details": [
+        {
+            "occupation": "Accountants and Auditors",
+            "question": "Which software skills are associated with Accountants and Auditors?",
+            "expected_count": 1,
+            "retrieved_count": 987,
+            "hits_at_k": 0,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "f1_at_k": 0.0,
+            "reciprocal_rank": 0.058824,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "1099 ProsSoftware",
+                "Abacus Tax",
+                "Accountants Templates JAZZ-It!",
+                "Accounting compliance software",
+                "Accounting fraud detection software",
+                "Accounts payable software",
+                "Accounts receivable software",
+                "ACCUCert",
+                "Accurate NXG",
+                "ACL Audit Exchange"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Administrative Services Managers",
+            "question": "Which software skills are associated with Administrative Services Managers?",
+            "expected_count": 1,
+            "retrieved_count": 335,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe PageMaker",
+                "ADP Enterprise HR",
+                "ADP Workforce Now",
+                "Atlassian JIRA",
+                "Autodesk AutoCAD",
+                "Blackbaud The Raiser's Edge",
+                "Database software",
+                "Delphi Technology",
+                "Email software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Advertising and Promotions Managers",
+            "question": "Which software skills are associated with Advertising and Promotions Managers?",
+            "expected_count": 1,
+            "retrieved_count": 614,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Actuate BIRT",
+                "Adobe Acrobat",
+                "Adobe Acrobat Reader",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Experience Manager (AEM)",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe PageMaker"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Architectural and Civil Drafters",
+            "question": "Which software skills are associated with Architectural and Civil Drafters?",
+            "expected_count": 1,
+            "retrieved_count": 758,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "100 Plus Hatch Pattern Library",
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe LiveMotion",
+                "Adobe Photoshop",
+                "Alias Wavefront Design Studio",
+                "Animation software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Art Directors",
+            "question": "Which software skills are associated with Art Directors?",
+            "expected_count": 2,
+            "retrieved_count": 587,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Director",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe ImageReady",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Art Therapists",
+            "question": "Which software skills are associated with Art Therapists?",
+            "expected_count": 1,
+            "retrieved_count": 614,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Appointment scheduling software",
+                "Autodesk Maya",
+                "Case management software",
+                "IBM SPSS Statistics"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Art, Drama, and Music Teachers, Postsecondary",
+            "question": "Which software skills are associated with Art, Drama, and Music Teachers, Postsecondary?",
+            "expected_count": 1,
+            "retrieved_count": 134,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Audition",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Apple DVD Studio Pro",
+                "Apple Final Cut Pro"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",
+            "question": "Which software skills are associated with Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary?",
+            "expected_count": 1,
+            "retrieved_count": 167,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "ACD Systems Canvas",
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Photoshop",
+                "Ansys Fluent",
+                "Blackboard Learn",
+                "Blackboard software",
+                "CGG HampsonRussell",
+                "Collaborative editing software",
+                "Corel CorelDraw Graphics Suite"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Audio and Video Technicians",
+            "question": "Which software skills are associated with Audio and Video Technicians?",
+            "expected_count": 1,
+            "retrieved_count": 668,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe After Effects",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Apple Final Cut Pro",
+                "Apple iMovie",
+                "Blackboard software",
+                "Cisco IOS",
+                "Cisco Webex"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Bookkeeping, Accounting, and Auditing Clerks",
+            "question": "Which software skills are associated with Bookkeeping, Accounting, and Auditing Clerks?",
+            "expected_count": 1,
+            "retrieved_count": 613,
+            "hits_at_k": 0,
+            "precision_at_k": 0.0,
+            "recall_at_k": 0.0,
+            "f1_at_k": 0.0,
+            "reciprocal_rank": 0.090909,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Accounts payable software",
+                "Accounts receivable software",
+                "Accurate NXG",
+                "AcornSystems Corporate Performance Management",
+                "ACS Technologies ACS Financial Suite",
+                "Act!",
+                "Activant Solutions Activant Prophet 21",
+                "AdaptaSoft CyberPay",
+                "Adobe Acrobat",
+                "ADP Pay eXpert"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Broadcast Technicians",
+            "question": "Which software skills are associated with Broadcast Technicians?",
+            "expected_count": 1,
+            "retrieved_count": 646,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe After Effects",
+                "Adobe Audition",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Adobe Premiere Pro",
+                "Apple Final Cut Pro",
+                "Autodesk AutoCAD",
+                "Avid Technology audio visual editing software",
+                "Character generator software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Business Intelligence Analysts",
+            "question": "Which software skills are associated with Business Intelligence Analysts?",
+            "expected_count": 1,
+            "retrieved_count": 656,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "Actuate Eclipse BIRT",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe Dreamweaver",
+                "Advanced business application programming ABAP",
+                "Airtable",
+                "AJAX",
+                "Alteryx software",
+                "Amazon DynamoDB",
+                "Amazon Elastic Compute Cloud EC2"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Camera Operators, Television, Video, and Film",
+            "question": "Which software skills are associated with Camera Operators, Television, Video, and Film?",
+            "expected_count": 1,
+            "retrieved_count": 474,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Adobe Premiere Pro",
+                "Apple Final Cut Pro",
+                "Apple Final Cut Studio"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Commercial and Industrial Designers",
+            "question": "Which software skills are associated with Commercial and Industrial Designers?",
+            "expected_count": 1,
+            "retrieved_count": 691,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "1CadCam Unigraphics",
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe FreeHand MX",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Apache Maven",
+                "Apple iOS"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Compensation and Benefits Managers",
+            "question": "Which software skills are associated with Compensation and Benefits Managers?",
+            "expected_count": 1,
+            "retrieved_count": 665,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.125,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "!Trak-it Solutions !Trak-it HR",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe PageMaker",
+                "Adobe Photoshop",
+                "ADP Employease",
+                "ADP HR/Benefits Solution",
+                "ADP Workforce Now",
+                "AdRelevance",
+                "Apex Business Software iHR"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Compensation, Benefits, and Job Analysis Specialists",
+            "question": "Which software skills are associated with Compensation, Benefits, and Job Analysis Specialists?",
+            "expected_count": 1,
+            "retrieved_count": 777,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.142857,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Actuarial Systems Corporation AIM",
+                "Actuarial Systems Corporation Compliance Testing System",
+                "Actuarial Systems Corporation Defined Benefit System",
+                "Actuarial Systems Corporation Document Generation and Management System",
+                "Actuarial Systems Corporation DV Direct",
+                "ADP Enterprise eTIME",
+                "ADP Workforce Now",
+                "Apex Business Software iBenefits",
+                "Ascentis Employee Self-Service",
+                "Ascentis HR"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Computer Network Architects",
+            "question": "Which software skills are associated with Computer Network Architects?",
+            "expected_count": 2,
+            "retrieved_count": 880,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Access management software",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Advanced business application programming ABAP",
+                "AirMagnet Enterprise",
+                "AJAX",
+                "Amazon DynamoDB",
+                "Amazon Elastic Compute Cloud EC2",
+                "Amazon Redshift",
+                "Amazon Simple Storage Service S3"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Computer Programmers",
+            "question": "Which software skills are associated with Computer Programmers?",
+            "expected_count": 2,
+            "retrieved_count": 901,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.166667,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe ColdFusion"
+            ],
+            "retrieved_software": [
+                "A programming language APL",
+                "ABC Compiler",
+                "ABC: the AspectBench Compiler for AspectJ",
+                "Ada",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe ColdFusion",
+                "Adobe Dreamweaver",
+                "Adobe Flex",
+                "Adobe Illustrator"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Computer Systems Analysts",
+            "question": "Which software skills are associated with Computer Systems Analysts?",
+            "expected_count": 3,
+            "retrieved_count": 798,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 0.666667,
+            "f1_at_k": 0.307692,
+            "reciprocal_rank": 0.142857,
+            "expected_software": [
+                "ADP Workforce Now",
+                "Adobe ActionScript",
+                "Adobe ColdFusion"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Access management software",
+                "AcmeStudio",
+                "Active directory software",
+                "Ada",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe ColdFusion",
+                "Adobe Dreamweaver",
+                "Adobe Flex"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Computer Systems Engineers/Architects",
+            "question": "Which software skills are associated with Computer Systems Engineers/Architects?",
+            "expected_count": 1,
+            "retrieved_count": 727,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe AIR",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Flex",
+                "Adobe FrameMaker",
+                "Adobe Photoshop",
+                "Advanced business application programming ABAP"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Computer User Support Specialists",
+            "question": "Which software skills are associated with Computer User Support Specialists?",
+            "expected_count": 1,
+            "retrieved_count": 601,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Active directory software",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe Creative Cloud software",
+                "Adobe Distiller",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Construction Managers",
+            "question": "Which software skills are associated with Construction Managers?",
+            "expected_count": 1,
+            "retrieved_count": 313,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "AEC Software FastTrack Schedule"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe Creative Cloud software",
+                "AEC Software FastTrack Schedule",
+                "ArenaSoft Estimating",
+                "Autodesk AutoCAD",
+                "Autodesk AutoCAD Civil 3D",
+                "Autodesk Revit",
+                "Axios Systems assyst",
+                "Bechtel Software SETROUTE"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Customer Service Representatives",
+            "question": "Which software skills are associated with Customer Service Representatives?",
+            "expected_count": 1,
+            "retrieved_count": 595,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.166667,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Active Data Online WebChat",
+                "Adobe Acrobat",
+                "Adobe Creative Cloud software",
+                "Adobe Illustrator",
+                "Adobe Photoshop",
+                "ADP Workforce Now",
+                "Airtable",
+                "Apple Keynote",
+                "Apple macOS",
+                "Applied Systems Vision"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Database Administrators",
+            "question": "Which software skills are associated with Database Administrators?",
+            "expected_count": 1,
+            "retrieved_count": 765,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "ADO.NET"
+            ],
+            "retrieved_software": [
+                "Ab Initio",
+                "Access management software",
+                "Acronis Recovery Expert",
+                "ADO.NET",
+                "Adobe Dreamweaver",
+                "Advanced business application programming ABAP",
+                "AJAX",
+                "Amazon Data Pipeline",
+                "Amazon DynamoDB",
+                "Amazon Elastic Compute Cloud EC2"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Database Architects",
+            "question": "Which software skills are associated with Database Architects?",
+            "expected_count": 1,
+            "retrieved_count": 777,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.166667,
+            "expected_software": [
+                "ADO.NET"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Ab Initio",
+                "Access management software",
+                "Acronis Recovery Expert",
+                "Adeptia ETL Suite",
+                "ADO.NET",
+                "Adobe Acrobat",
+                "Adobe Dreamweaver",
+                "Advanced business application programming ABAP",
+                "AJAX"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Desktop Publishers",
+            "question": "Which software skills are associated with Desktop Publishers?",
+            "expected_count": 2,
+            "retrieved_count": 531,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Actuate DocBook",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe FrameMaker",
+                "Adobe FreeHand MX",
+                "Adobe Illustrator",
+                "Adobe InDesign"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Editors",
+            "question": "Which software skills are associated with Editors?",
+            "expected_count": 1,
+            "retrieved_count": 522,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Captivate",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe FrameMaker",
+                "Adobe Illustrator",
+                "Adobe InCopy",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Educational, Guidance, and Career Counselors and Advisors",
+            "question": "Which software skills are associated with Educational, Guidance, and Career Counselors and Advisors?",
+            "expected_count": 1,
+            "retrieved_count": 721,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "ACT Discover",
+                "ACT WorkKeys",
+                "Adobe ActionScript",
+                "Adobe Photoshop",
+                "Athena Software Penelope Case Management",
+                "Blackbaud The Raiser's Edge",
+                "Blackboard software",
+                "Blackboard Wimba",
+                "Bloomz",
+                "Career Cruising"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Electrical and Electronic Engineering Technologists and Technicians",
+            "question": "Which software skills are associated with Electrical and Electronic Engineering Technologists and Technicians?",
+            "expected_count": 1,
+            "retrieved_count": 366,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Agilent Advanced Design System ADS",
+                "Altera MAX",
+                "Altera Quartus II",
+                "Altium Designer",
+                "Anadigm Designer2 EDA",
+                "Analog Devices VisualDSP++",
+                "Ansoft HFSS",
+                "Ansys Fluent"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Entertainment and Recreation Managers, Except Gambling",
+            "question": "Which software skills are associated with Entertainment and Recreation Managers, Except Gambling?",
+            "expected_count": 1,
+            "retrieved_count": 609,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "ADP Workforce Now",
+                "Airtable",
+                "Apple Keynote",
+                "Apple macOS",
+                "Atlassian Confluence",
+                "Blackboard software",
+                "Blink",
+                "Cisco Webex",
+                "Dropbox"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Facilities Managers",
+            "question": "Which software skills are associated with Facilities Managers?",
+            "expected_count": 1,
+            "retrieved_count": 365,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe PageMaker",
+                "ADP Enterprise HR",
+                "ADP Workforce Now",
+                "Autodesk AutoCAD",
+                "Autodesk Revit",
+                "Blackbaud The Raiser's Edge",
+                "Delphi Technology",
+                "Email software",
+                "FileMaker Pro"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Film and Video Editors",
+            "question": "Which software skills are associated with Film and Video Editors?",
+            "expected_count": 1,
+            "retrieved_count": 687,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Captivate",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe FrameMaker",
+                "Adobe Illustrator",
+                "Adobe InCopy",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Financial Managers",
+            "question": "Which software skills are associated with Financial Managers?",
+            "expected_count": 1,
+            "retrieved_count": 290,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Accounts receivable software",
+                "Adobe Acrobat",
+                "ADP Workforce Now",
+                "Alteryx software",
+                "ARES Corporation PRISM Project Estimator",
+                "Blackbaud The Raiser's Edge",
+                "Credit management software",
+                "Database software",
+                "Delphi Technology",
+                "FileMaker Pro"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Financial Risk Specialists",
+            "question": "Which software skills are associated with Financial Risk Specialists?",
+            "expected_count": 1,
+            "retrieved_count": 529,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "ADP Workforce Now",
+                "Advanced Portfolio Technologies Report Builder",
+                "Advanced Portfolio Technologies Simulator",
+                "Amazon Web Services AWS software",
+                "Analyse-it",
+                "AnalyzerXL",
+                "Annuities analysis software",
+                "Apache Hive",
+                "Apache Pig",
+                "Apple AppleWorks"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Financial and Investment Analysts",
+            "question": "Which software skills are associated with Financial and Investment Analysts?",
+            "expected_count": 1,
+            "retrieved_count": 734,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "ADP Workforce Now",
+                "Advanced Portfolio Technologies Report Builder",
+                "Advanced Portfolio Technologies Simulator",
+                "Alteryx software",
+                "Analyse-it",
+                "AnalyzerXL",
+                "Annuities analysis software",
+                "Apache Hive",
+                "Apache Pig",
+                "Apple AppleWorks"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Fine Artists, Including Painters, Sculptors, and Illustrators",
+            "question": "Which software skills are associated with Fine Artists, Including Painters, Sculptors, and Illustrators?",
+            "expected_count": 2,
+            "retrieved_count": 643,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe FrameMaker",
+                "Adobe FreeHand MX",
+                "Adobe Illustrator",
+                "Adobe ImageReady",
+                "Adobe InDesign"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "First-Line Supervisors of Food Preparation and Serving Workers",
+            "question": "Which software skills are associated with First-Line Supervisors of Food Preparation and Serving Workers?",
+            "expected_count": 1,
+            "retrieved_count": 197,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "ADP Workforce Now",
+                "CaterPro",
+                "CBORD Foodservice Suite",
+                "CBORD Group Menu Management System",
+                "Compeat Restaurant Accounting Systems",
+                "Compris Advanced Manager's Workstation",
+                "Compris software",
+                "CostGuard",
+                "Delphi Technology",
+                "Evernote"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "First-Line Supervisors of Material-Moving Machine and Vehicle Operators",
+            "question": "Which software skills are associated with First-Line Supervisors of Material-Moving Machine and Vehicle Operators?",
+            "expected_count": 1,
+            "retrieved_count": 182,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Actsoft Comet Tracker"
+            ],
+            "retrieved_software": [
+                "@Road GeoManager",
+                "Accellos Real Dispatch",
+                "Actsoft Comet Tracker",
+                "Barcode software",
+                "Bill of lading software",
+                "CAPE Systems CAPE PACK",
+                "CAPE Systems TRUCKFILL",
+                "Commercial vehicle operations CVO software",
+                "Coptimal Logics AutoLoad Pro",
+                "Creative Systems Corporation Freight-Link System"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "First-Line Supervisors of Office and Administrative Support Workers",
+            "question": "Which software skills are associated with First-Line Supervisors of Office and Administrative Support Workers?",
+            "expected_count": 1,
+            "retrieved_count": 197,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "ADP Workforce Now",
+                "Apple macOS",
+                "Blackbaud The Raiser's Edge",
+                "Blackboard software",
+                "Bookkeeping software",
+                "Citrix cloud computing software",
+                "Contract management software",
+                "Data entry software",
+                "Database software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Fundraising Managers",
+            "question": "Which software skills are associated with Fundraising Managers?",
+            "expected_count": 1,
+            "retrieved_count": 365,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Distiller",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe PageMaker",
+                "Adobe Photoshop",
+                "Airtable"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "General and Operations Managers",
+            "question": "Which software skills are associated with General and Operations Managers?",
+            "expected_count": 1,
+            "retrieved_count": 614,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.166667,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Act!",
+                "ActionWare",
+                "Adobe Acrobat",
+                "Adobe Creative Cloud software",
+                "Adobe Photoshop",
+                "ADP Workforce Now",
+                "Airtable",
+                "Amazon Web Services AWS software",
+                "AMG Teleran SalesInSync",
+                "Apache Hadoop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Geographic Information Systems Technologists and Technicians",
+            "question": "Which software skills are associated with Geographic Information Systems Technologists and Technicians?",
+            "expected_count": 3,
+            "retrieved_count": 479,
+            "hits_at_k": 3,
+            "precision_at_k": 0.3,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.461538,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "ADO.NET",
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "ADO.NET",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe Photoshop",
+                "Agronomic modeling software",
+                "Amazon Web Services AWS software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Graphic Designers",
+            "question": "Which software skills are associated with Graphic Designers?",
+            "expected_count": 3,
+            "retrieved_count": 595,
+            "hits_at_k": 3,
+            "precision_at_k": 0.3,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.461538,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe ColdFusion"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe ColdFusion",
+                "Adobe Creative Cloud software",
+                "Adobe Distiller",
+                "Adobe Dreamweaver",
+                "Adobe FrameMaker",
+                "Adobe FreeHand MX",
+                "Adobe Illustrator"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Health Specialties Teachers, Postsecondary",
+            "question": "Which software skills are associated with Health Specialties Teachers, Postsecondary?",
+            "expected_count": 1,
+            "retrieved_count": 148,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "Adobe Presenter"
+            ],
+            "retrieved_software": [
+                "Adobe Presenter",
+                "Articulate Rapid E-Learning Studio",
+                "Blackboard Learn",
+                "Blackboard software",
+                "Collaborative editing software",
+                "Course management system software",
+                "Dental software",
+                "Desire2Learn LMS software",
+                "DOC Cop",
+                "EcoLogic ADAM Indoor Air Quality and Analytical Data Management"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Human Resources Assistants, Except Payroll and Timekeeping",
+            "question": "Which software skills are associated with Human Resources Assistants, Except Payroll and Timekeeping?",
+            "expected_count": 1,
+            "retrieved_count": 406,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "ADP Enterprise HR",
+                "ADP Workforce Now",
+                "Applicant tracking software",
+                "Blackboard Learn",
+                "Blackboard Learning System",
+                "Corel WordPerfect Office Suite",
+                "Database software",
+                "Document management system software",
+                "Email software",
+                "Employee performance management system"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Human Resources Managers",
+            "question": "Which software skills are associated with Human Resources Managers?",
+            "expected_count": 1,
+            "retrieved_count": 427,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.125,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "AASoftTech Web Organization Chart",
+                "AccountantsWorld Payroll Relief",
+                "ADP Enterprise HR",
+                "ADP ezLaborManager",
+                "ADP HR/Benefits Solution",
+                "ADP HR/Profile",
+                "ADP Pay eXpert",
+                "ADP Workforce Now",
+                "AllNetic Working Time Tracker",
+                "Applicant tracking software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Human Resources Specialists",
+            "question": "Which software skills are associated with Human Resources Specialists?",
+            "expected_count": 1,
+            "retrieved_count": 471,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.111111,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Human Capital Application Solution Accelerator",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe LifeCycle Enterprise Suite",
+                "Adobe Photoshop",
+                "ADP Workforce Now",
+                "Advanced business application programming ABAP"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Industrial Production Managers",
+            "question": "Which software skills are associated with Industrial Production Managers?",
+            "expected_count": 1,
+            "retrieved_count": 297,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "ABB Optimize IT Predict & Control",
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Apple Final Cut Pro",
+                "Autodesk AutoCAD",
+                "AVEVA InTouch HMI",
+                "Citect IIM",
+                "CitectSCADA Reports"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Information Security Analysts",
+            "question": "Which software skills are associated with Information Security Analysts?",
+            "expected_count": 1,
+            "retrieved_count": 740,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.2,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Access management software",
+                "AccessData FTK",
+                "Active directory software",
+                "Adobe ActionScript",
+                "Advanced business application programming ABAP",
+                "AJAX",
+                "Amazon DynamoDB",
+                "Amazon Elastic Compute Cloud EC2",
+                "Amazon Redshift"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Information Technology Project Managers",
+            "question": "Which software skills are associated with Information Technology Project Managers?",
+            "expected_count": 2,
+            "retrieved_count": 528,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 0.5,
+            "f1_at_k": 0.166667,
+            "reciprocal_rank": 0.2,
+            "expected_software": [
+                "AEC Software FastTrack Schedule",
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "24SevenOffice Project",
+                "3M Post-it App",
+                "Actano Rplan",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Instructional Coordinators",
+            "question": "Which software skills are associated with Instructional Coordinators?",
+            "expected_count": 3,
+            "retrieved_count": 566,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 0.666667,
+            "f1_at_k": 0.307692,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Presenter"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Captivate",
+                "Adobe Connect",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe eLearning Suite",
+                "Adobe FrameMaker",
+                "Adobe Illustrator"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Insurance Sales Agents",
+            "question": "Which software skills are associated with Insurance Sales Agents?",
+            "expected_count": 1,
+            "retrieved_count": 325,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe After Effects",
+                "Advantage Information Systems The Agency Advantage",
+                "Agency management software",
+                "Agency Master",
+                "Agency Software AgencyPro",
+                "Allied Financial Software Act4Advisors",
+                "Allstar Software Systems Kofax",
+                "AMS Services AMS 360",
+                "AMS Services AMS Sagitta",
+                "Apple Final Cut Pro"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Judicial Law Clerks",
+            "question": "Which software skills are associated with Judicial Law Clerks?",
+            "expected_count": 1,
+            "retrieved_count": 668,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Advanced Technologies Class Act"
+            ],
+            "retrieved_software": [
+                "Aderant CompuLaw",
+                "Adobe Acrobat",
+                "Advanced Technologies Class Act",
+                "American Legalnet eDockets",
+                "American Legalnet Smart Dockets",
+                "Canyon Solutions Jcats",
+                "Compugov DocketView",
+                "Corel WordPerfect Office Suite",
+                "Infocom JACS",
+                "Justice Systems FullCourt Enterprise"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Lawyers",
+            "question": "Which software skills are associated with Lawyers?",
+            "expected_count": 1,
+            "retrieved_count": 588,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.166667,
+            "expected_software": [
+                "Advanced Technologies Class Act"
+            ],
+            "retrieved_software": [
+                "Abacus Data Systems AbacusLaw",
+                "AbacusNext HotDocs",
+                "ADC Legal Systems Perfect Practice",
+                "ADERANT Expert Matter Center",
+                "Adobe Acrobat",
+                "Advanced Technologies Class Act",
+                "AdvantageLaw WinVantage",
+                "Anacomp CaseLogistix",
+                "Argosy Legal Systems Power Closer",
+                "Best Case Solutions Best Case Bankruptcy"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Legal Secretaries and Administrative Assistants",
+            "question": "Which software skills are associated with Legal Secretaries and Administrative Assistants?",
+            "expected_count": 1,
+            "retrieved_count": 629,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.2,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "A1-Law",
+                "AbacusNext HotDocs",
+                "Aderant CompuLaw",
+                "Adobe Acrobat",
+                "ADP Workforce Now",
+                "Amortization calculation software",
+                "Appointment scheduling software",
+                "Billing software",
+                "Case management software",
+                "Chrome River Expense"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Librarians and Media Collections Specialists",
+            "question": "Which software skills are associated with Librarians and Media Collections Specialists?",
+            "expected_count": 1,
+            "retrieved_count": 735,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Adobe Premiere Pro",
+                "Apple Final Cut Pro",
+                "Apple iMovie"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Management Analysts",
+            "question": "Which software skills are associated with Management Analysts?",
+            "expected_count": 2,
+            "retrieved_count": 750,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "ADP Workforce Now",
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe Dreamweaver",
+                "Adobe InDesign",
+                "ADP Workforce Now",
+                "Advanced business application programming ABAP",
+                "Airtable",
+                "AJAX",
+                "Alteryx software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Market Research Analysts and Marketing Specialists",
+            "question": "Which software skills are associated with Market Research Analysts and Marketing Specialists?",
+            "expected_count": 2,
+            "retrieved_count": 870,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.166667,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "AcaStat Software",
+                "Act!",
+                "Adaptive conjoint analysis ACA software",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Marketing Managers",
+            "question": "Which software skills are associated with Marketing Managers?",
+            "expected_count": 3,
+            "retrieved_count": 365,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 0.666667,
+            "f1_at_k": 0.307692,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "AEC Software FastTrack Schedule",
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe Acrobat Reader",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "AdSense Tracker"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Mechanical Drafters",
+            "question": "Which software skills are associated with Mechanical Drafters?",
+            "expected_count": 1,
+            "retrieved_count": 663,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "1CadCam Unigraphics",
+                "Adobe After Effects",
+                "Adobe LiveMotion",
+                "Autodesk AutoCAD",
+                "Autodesk AutoCAD Civil 3D",
+                "Autodesk Inventor",
+                "Autodesk Mechanical",
+                "Autodesk Navisworks",
+                "Autodesk Revit",
+                "Bentley MicroStation"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Mechanical Engineers",
+            "question": "Which software skills are associated with Mechanical Engineers?",
+            "expected_count": 1,
+            "retrieved_count": 719,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "1CadCam Unigraphics",
+                "Accelerated life testing software",
+                "Adobe ActionScript",
+                "Adobe Illustrator",
+                "ANSYS simulation software",
+                "Autodesk AutoCAD",
+                "Autodesk AutoCAD Civil 3D",
+                "Autodesk Revit",
+                "Bentley MicroStation",
+                "Bill of materials software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Media Technical Directors/Managers",
+            "question": "Which software skills are associated with Media Technical Directors/Managers?",
+            "expected_count": 1,
+            "retrieved_count": 290,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe After Effects",
+                "Adobe Audition",
+                "Adobe Experience Manager (AEM)",
+                "Adobe Photoshop",
+                "Apple Final Cut Pro",
+                "Atlassian JIRA",
+                "Autodesk Maya",
+                "Avid Technology audio visual editing software",
+                "Avid Technology Media Composer",
+                "Avid Technology Pro Tools"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Network and Computer Systems Administrators",
+            "question": "Which software skills are associated with Network and Computer Systems Administrators?",
+            "expected_count": 1,
+            "retrieved_count": 873,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.2,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "Access management software",
+                "Active directory software",
+                "Adexa eGPS Suite",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe Dreamweaver",
+                "Advanced business application programming ABAP",
+                "AJAX",
+                "Amazon DynamoDB",
+                "Amazon Elastic Compute Cloud EC2"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "News Analysts, Reporters, and Journalists",
+            "question": "Which software skills are associated with News Analysts, Reporters, and Journalists?",
+            "expected_count": 1,
+            "retrieved_count": 773,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe After Effects",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Adobe Premiere Pro",
+                "Apple Final Cut Pro",
+                "Audion Laboratories VoxPro",
+                "Avid Technology Pro Tools",
+                "Desktop Technologies NewsBoss",
+                "ESRI ArcView",
+                "Facebook"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Office Clerks, General",
+            "question": "Which software skills are associated with Office Clerks, General?",
+            "expected_count": 1,
+            "retrieved_count": 631,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe InDesign",
+                "ADP Workforce Now",
+                "Alpha Software Alpha Five",
+                "Appointment scheduling software",
+                "Billing software",
+                "Blackbaud The Raiser's Edge",
+                "Blackboard software",
+                "Bookkeeping software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Payroll and Timekeeping Clerks",
+            "question": "Which software skills are associated with Payroll and Timekeeping Clerks?",
+            "expected_count": 1,
+            "retrieved_count": 613,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "ADP Enterprise HR",
+                "ADP eTIME",
+                "ADP PC/Payroll",
+                "ADP Workforce Now",
+                "API Navigator",
+                "Asure Software HCM",
+                "Automated payroll software",
+                "Automated timekeeping software",
+                "BMH Open4 Payroll",
+                "BSI ComplianceFactory"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Photographers",
+            "question": "Which software skills are associated with Photographers?",
+            "expected_count": 1,
+            "retrieved_count": 498,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Adobe Photoshop Lightroom",
+                "Apple Final Cut Pro",
+                "Apple macOS",
+                "Blinkbid"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Producers and Directors",
+            "question": "Which software skills are associated with Producers and Directors?",
+            "expected_count": 2,
+            "retrieved_count": 801,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Audition",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Adobe Premiere Pro"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Project Management Specialists",
+            "question": "Which software skills are associated with Project Management Specialists?",
+            "expected_count": 1,
+            "retrieved_count": 474,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.2,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "ADP Workforce Now",
+                "Airtable",
+                "Apple Keynote",
+                "Apple macOS",
+                "Asana",
+                "Atlassian Bamboo"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Proofreaders and Copy Markers",
+            "question": "Which software skills are associated with Proofreaders and Copy Markers?",
+            "expected_count": 1,
+            "retrieved_count": 845,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Captivate",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe FrameMaker",
+                "Adobe Illustrator",
+                "Adobe InCopy",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Public Relations Managers",
+            "question": "Which software skills are associated with Public Relations Managers?",
+            "expected_count": 1,
+            "retrieved_count": 297,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Distiller",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe PageMaker",
+                "Adobe Photoshop",
+                "Airtable"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Public Relations Specialists",
+            "question": "Which software skills are associated with Public Relations Specialists?",
+            "expected_count": 2,
+            "retrieved_count": 432,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.2,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe Acrobat Reader",
+                "Adobe Acrobat Writer",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Sales Managers",
+            "question": "Which software skills are associated with Sales Managers?",
+            "expected_count": 1,
+            "retrieved_count": 365,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ActionScript"
+            ],
+            "retrieved_software": [
+                "Act!",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe Creative Cloud software",
+                "Airtable",
+                "Apple Keynote",
+                "Avidian Technologies Prophet",
+                "Bentley MicroStation",
+                "Blackbaud The Raiser's Edge",
+                "Contact management software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+            "question": "Which software skills are associated with Secretaries and Administrative Assistants, Except Legal, Medical, and Executive?",
+            "expected_count": 1,
+            "retrieved_count": 375,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.125,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "ADP Workforce Now",
+                "Airtable",
+                "Apache Cassandra"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Set and Exhibit Designers",
+            "question": "Which software skills are associated with Set and Exhibit Designers?",
+            "expected_count": 1,
+            "retrieved_count": 750,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Act-3D Quest3D",
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Director",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop",
+                "Autodesk 3ds Max",
+                "Autodesk AutoCAD"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Shuttle Drivers and Chauffeurs",
+            "question": "Which software skills are associated with Shuttle Drivers and Chauffeurs?",
+            "expected_count": 1,
+            "retrieved_count": 670,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "Actsoft Comet Tracker"
+            ],
+            "retrieved_software": [
+                "Actsoft Comet Tracker",
+                "AOL MapQuest",
+                "Digital Dispatch",
+                "Easy Dispatch",
+                "EventHelix WebTaxi",
+                "Facebook",
+                "Global positioning system GPS software",
+                "GPC Autocab",
+                "Microsoft Excel",
+                "Microsoft Office software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Software Developers",
+            "question": "Which software skills are associated with Software Developers?",
+            "expected_count": 3,
+            "retrieved_count": 509,
+            "hits_at_k": 3,
+            "precision_at_k": 0.3,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.461538,
+            "reciprocal_rank": 0.166667,
+            "expected_software": [
+                "ADO.NET",
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "A programming language APL",
+                "ABC Compiler",
+                "ABC: the AspectBench Compiler for AspectJ",
+                "Ada",
+                "ADO.NET",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Software Quality Assurance Analysts and Testers",
+            "question": "Which software skills are associated with Software Quality Assurance Analysts and Testers?",
+            "expected_count": 3,
+            "retrieved_count": 778,
+            "hits_at_k": 3,
+            "precision_at_k": 0.3,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.461538,
+            "reciprocal_rank": 0.142857,
+            "expected_software": [
+                "ADO.NET",
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "A programming language APL",
+                "ABC Compiler",
+                "ABC: the AspectBench Compiler for AspectJ",
+                "Acresso InstallAnywhere",
+                "Ada",
+                "ADO.NET",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Special Effects Artists and Animators",
+            "question": "Which software skills are associated with Special Effects Artists and Animators?",
+            "expected_count": 2,
+            "retrieved_count": 657,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.25,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Ability Photopaint",
+                "ACD Systems Canvas",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe AIR",
+                "Adobe Creative Cloud software",
+                "Adobe Director",
+                "Adobe Dreamweaver",
+                "Adobe Flex"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Survey Researchers",
+            "question": "Which software skills are associated with Survey Researchers?",
+            "expected_count": 1,
+            "retrieved_count": 551,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ColdFusion"
+            ],
+            "retrieved_software": [
+                "Acarda CallAssist",
+                "Acarda ForbiddenCalls",
+                "Adobe ColdFusion",
+                "Apian SurveyPro",
+                "Argus Perceptual Mapper",
+                "Askia Design",
+                "Askia Vista",
+                "Askia Web",
+                "Askiaanalyse",
+                "Askiaface"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Tax Examiners and Collectors, and Revenue Agents",
+            "question": "Which software skills are associated with Tax Examiners and Collectors, and Revenue Agents?",
+            "expected_count": 1,
+            "retrieved_count": 619,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "ADP Workforce Now",
+                "Alteryx software",
+                "Automated tax system software",
+                "Document management system software",
+                "Email software",
+                "Fund accounting software",
+                "Image processing systems",
+                "Intuit QuickBooks",
+                "Intuit TurboTax",
+                "Microsoft Access"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Taxi Drivers",
+            "question": "Which software skills are associated with Taxi Drivers?",
+            "expected_count": 1,
+            "retrieved_count": 512,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 1.0,
+            "expected_software": [
+                "Actsoft Comet Tracker"
+            ],
+            "retrieved_software": [
+                "Actsoft Comet Tracker",
+                "Digital Dispatch",
+                "Easy Dispatch",
+                "EventHelix WebTaxi",
+                "Facebook",
+                "GPC Autocab",
+                "Microsoft Excel",
+                "Microsoft Office software",
+                "Microsoft Windows",
+                "Mobile Knowledge Cabmate"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Training and Development Managers",
+            "question": "Which software skills are associated with Training and Development Managers?",
+            "expected_count": 2,
+            "retrieved_count": 625,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe Presenter"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe Captivate",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe Photoshop",
+                "Adobe Presenter",
+                "AgileView Software SmartView",
+                "Alchemy Systems SISTEM",
+                "Apache Cassandra"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Training and Development Specialists",
+            "question": "Which software skills are associated with Training and Development Specialists?",
+            "expected_count": 3,
+            "retrieved_count": 716,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 0.666667,
+            "f1_at_k": 0.307692,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Presenter"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Authorware",
+                "Adobe Captivate",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Treasurers and Controllers",
+            "question": "Which software skills are associated with Treasurers and Controllers?",
+            "expected_count": 1,
+            "retrieved_count": 853,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "ADP Workforce Now"
+            ],
+            "retrieved_software": [
+                "ADERANT Expert Back Office, Powered by Keystone",
+                "ADP software",
+                "ADP Workforce Now",
+                "Automatic Data Processing PC payroll for windows PCPW",
+                "Blackbaud The Raiser's Edge",
+                "Corel QuattroPro",
+                "Deltek professional services software",
+                "Exact Software Macola ES",
+                "FileMaker Pro",
+                "Fund accounting software"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Video Game Designers",
+            "question": "Which software skills are associated with Video Game Designers?",
+            "expected_count": 2,
+            "retrieved_count": 595,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "3D graphic design software",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Illustrator",
+                "Adobe Photoshop",
+                "Advanced business application programming ABAP",
+                "Atlassian JIRA",
+                "Autodesk 3ds Max",
+                "Autodesk Maya"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Web Administrators",
+            "question": "Which software skills are associated with Web Administrators?",
+            "expected_count": 2,
+            "retrieved_count": 760,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe ColdFusion"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe ColdFusion",
+                "Adobe Creative Cloud software",
+                "Adobe Director",
+                "Adobe Dreamweaver",
+                "Adobe Experience Manager (AEM)",
+                "Adobe FreeHand MX",
+                "Adobe Illustrator",
+                "Adobe InDesign"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Web Developers",
+            "question": "Which software skills are associated with Web Developers?",
+            "expected_count": 2,
+            "retrieved_count": 545,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Flex",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Web and Digital Interface Designers",
+            "question": "Which software skills are associated with Web and Digital Interface Designers?",
+            "expected_count": 2,
+            "retrieved_count": 750,
+            "hits_at_k": 2,
+            "precision_at_k": 0.2,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.333333,
+            "reciprocal_rank": 0.333333,
+            "expected_software": [
+                "Adobe ActionScript",
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "3M Post-it App",
+                "Adobe Acrobat",
+                "Adobe ActionScript",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Flex",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Photoshop"
+            ],
+            "missed_software": []
+        },
+        {
+            "occupation": "Writers and Authors",
+            "question": "Which software skills are associated with Writers and Authors?",
+            "expected_count": 1,
+            "retrieved_count": 729,
+            "hits_at_k": 1,
+            "precision_at_k": 0.1,
+            "recall_at_k": 1.0,
+            "f1_at_k": 0.181818,
+            "reciprocal_rank": 0.5,
+            "expected_software": [
+                "Adobe After Effects"
+            ],
+            "retrieved_software": [
+                "Adobe Acrobat",
+                "Adobe After Effects",
+                "Adobe Creative Cloud software",
+                "Adobe Dreamweaver",
+                "Adobe Illustrator",
+                "Adobe InDesign",
+                "Adobe Persuasion",
+                "Adobe Photoshop",
+                "Adobe Premiere Pro",
+                "Apple Final Cut Pro"
+            ],
+            "missed_software": []
+        }
+    ]
+}

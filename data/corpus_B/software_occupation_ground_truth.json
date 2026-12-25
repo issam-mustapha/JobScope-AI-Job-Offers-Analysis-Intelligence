@@ -1,0 +1,404 @@
+[
+    {
+        "software_name": "Actsoft Comet Tracker",
+        "normalized_name": "actsoft comet tracker",
+        "rdf_resource_count": 2,
+        "record_count": 3,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-0168e6ec-d819-11e9-8250-782bcb5df6ac",
+                "label": "Actsoft Comet Tracker",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17a71e45-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to manage, monitor, or optimize the flow of goods or services from an origin point to a destination."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-08bfdedb-9196-11ef-a783-005056bdd76e",
+                "label": "Actsoft Comet Tracker",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b8d01c-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to query, present, or edit information stored in a database system."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "First-Line Supervisors of Material-Moving Machine and Vehicle Operators",
+            "Shuttle Drivers and Chauffeurs",
+            "Taxi Drivers"
+        ]
+    },
+    {
+        "software_name": "ADO.NET",
+        "normalized_name": "ado net",
+        "rdf_resource_count": 2,
+        "record_count": 5,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-016243fd-d819-11e9-8250-782bcb5df6ac",
+                "label": "ADO.NET",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b87702-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to store, organize, or provide access to a set of related information."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-01622230-d819-11e9-8250-782bcb5df6ac",
+                "label": "ADO.NET",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b8d01c-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to query, present, or edit information stored in a database system."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "Database Administrators",
+            "Database Architects",
+            "Geographic Information Systems Technologists and Technicians",
+            "Software Developers",
+            "Software Quality Assurance Analysts and Testers"
+        ]
+    },
+    {
+        "software_name": "Adobe ActionScript",
+        "normalized_name": "adobe actionscript",
+        "rdf_resource_count": 2,
+        "record_count": 33,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-05892918-9196-11ef-a783-005056bdd76e",
+                "label": "Adobe ActionScript",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17ba7381-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to create or maintain applications which run on a computer or mobile device."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-086e7367-9196-11ef-a783-005056bdd76e",
+                "label": "Adobe ActionScript",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17bafbdb-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to create or maintain applications using object-oriented programming concepts."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "Art Directors",
+            "Business Intelligence Analysts",
+            "Computer Network Architects",
+            "Computer Programmers",
+            "Computer Systems Analysts",
+            "Computer Systems Engineers/Architects",
+            "Computer User Support Specialists",
+            "Desktop Publishers",
+            "Educational, Guidance, and Career Counselors and Advisors",
+            "Electrical and Electronic Engineering Technologists and Technicians",
+            "Fine Artists, Including Painters, Sculptors, and Illustrators",
+            "Geographic Information Systems Technologists and Technicians",
+            "Graphic Designers",
+            "Information Security Analysts",
+            "Information Technology Project Managers",
+            "Instructional Coordinators",
+            "Management Analysts",
+            "Market Research Analysts and Marketing Specialists",
+            "Marketing Managers",
+            "Mechanical Engineers",
+            "Network and Computer Systems Administrators",
+            "Producers and Directors",
+            "Public Relations Specialists",
+            "Sales Managers",
+            "Software Developers",
+            "Software Quality Assurance Analysts and Testers",
+            "Special Effects Artists and Animators",
+            "Training and Development Managers",
+            "Training and Development Specialists",
+            "Video Game Designers",
+            "Web Administrators",
+            "Web Developers",
+            "Web and Digital Interface Designers"
+        ]
+    },
+    {
+        "software_name": "Adobe After Effects",
+        "normalized_name": "adobe after effects",
+        "rdf_resource_count": 2,
+        "record_count": 41,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-0712815a-9196-11ef-a783-005056bdd76e",
+                "label": "Adobe After Effects",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b52669-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to draw or manipulate images. May adjust colors, add text, or apply special effects."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-05855dff-9196-11ef-a783-005056bdd76e",
+                "label": "Adobe After Effects",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b54e5c-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to enable production of video content."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "Advertising and Promotions Managers",
+            "Architectural and Civil Drafters",
+            "Art Directors",
+            "Art Therapists",
+            "Art, Drama, and Music Teachers, Postsecondary",
+            "Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",
+            "Audio and Video Technicians",
+            "Broadcast Technicians",
+            "Camera Operators, Television, Video, and Film",
+            "Commercial and Industrial Designers",
+            "Computer Network Architects",
+            "Desktop Publishers",
+            "Editors",
+            "Film and Video Editors",
+            "Fine Artists, Including Painters, Sculptors, and Illustrators",
+            "Fundraising Managers",
+            "Geographic Information Systems Technologists and Technicians",
+            "Graphic Designers",
+            "Industrial Production Managers",
+            "Instructional Coordinators",
+            "Insurance Sales Agents",
+            "Librarians and Media Collections Specialists",
+            "Market Research Analysts and Marketing Specialists",
+            "Marketing Managers",
+            "Mechanical Drafters",
+            "Media Technical Directors/Managers",
+            "News Analysts, Reporters, and Journalists",
+            "Photographers",
+            "Producers and Directors",
+            "Proofreaders and Copy Markers",
+            "Public Relations Managers",
+            "Public Relations Specialists",
+            "Set and Exhibit Designers",
+            "Software Developers",
+            "Software Quality Assurance Analysts and Testers",
+            "Special Effects Artists and Animators",
+            "Training and Development Specialists",
+            "Video Game Designers",
+            "Web Developers",
+            "Web and Digital Interface Designers",
+            "Writers and Authors"
+        ]
+    },
+    {
+        "software_name": "Adobe ColdFusion",
+        "normalized_name": "adobe coldfusion",
+        "rdf_resource_count": 2,
+        "record_count": 5,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-0757906b-9196-11ef-a783-005056bdd76e",
+                "label": "Adobe ColdFusion",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b61867-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to develop or edit web sites or individual pages."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-0161cc46-d819-11e9-8250-782bcb5df6ac",
+                "label": "Adobe ColdFusion",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17bb85f3-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to create or maintain applications accessed through web sites or using web technologies such as HTML."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "Computer Programmers",
+            "Computer Systems Analysts",
+            "Graphic Designers",
+            "Survey Researchers",
+            "Web Administrators"
+        ]
+    },
+    {
+        "software_name": "Adobe Presenter",
+        "normalized_name": "adobe presenter",
+        "rdf_resource_count": 2,
+        "record_count": 4,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-07b6c5c9-9196-11ef-a783-005056bdd76e",
+                "label": "Adobe Presenter",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b5f4f6-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to create presentations, speeches, or slideshows."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-05bfa0f0-9196-11ef-a783-005056bdd76e",
+                "label": "Adobe Presenter",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17bc4213-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to create, manage, or provide instructional material or courses accessed from a computer."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "Health Specialties Teachers, Postsecondary",
+            "Instructional Coordinators",
+            "Training and Development Managers",
+            "Training and Development Specialists"
+        ]
+    },
+    {
+        "software_name": "ADP Workforce Now",
+        "normalized_name": "adp workforce now",
+        "rdf_resource_count": 2,
+        "record_count": 26,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-0167c0aa-d819-11e9-8250-782bcb5df6ac",
+                "label": "ADP Workforce Now",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b8d01c-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to query, present, or edit information stored in a database system."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-015ef92b-d819-11e9-8250-782bcb5df6ac",
+                "label": "ADP Workforce Now",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17a6f4a4-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to manage employee evaluations, track wages or absenteeism, maintain safety records, or manage hours or time off."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "Accountants and Auditors",
+            "Administrative Services Managers",
+            "Bookkeeping, Accounting, and Auditing Clerks",
+            "Compensation and Benefits Managers",
+            "Compensation, Benefits, and Job Analysis Specialists",
+            "Computer Systems Analysts",
+            "Customer Service Representatives",
+            "Entertainment and Recreation Managers, Except Gambling",
+            "Facilities Managers",
+            "Financial Managers",
+            "Financial Risk Specialists",
+            "Financial and Investment Analysts",
+            "First-Line Supervisors of Food Preparation and Serving Workers",
+            "First-Line Supervisors of Office and Administrative Support Workers",
+            "General and Operations Managers",
+            "Human Resources Assistants, Except Payroll and Timekeeping",
+            "Human Resources Managers",
+            "Human Resources Specialists",
+            "Legal Secretaries and Administrative Assistants",
+            "Management Analysts",
+            "Office Clerks, General",
+            "Payroll and Timekeeping Clerks",
+            "Project Management Specialists",
+            "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+            "Tax Examiners and Collectors, and Revenue Agents",
+            "Treasurers and Controllers"
+        ]
+    },
+    {
+        "software_name": "Advanced Technologies Class Act",
+        "normalized_name": "advanced technologies class act",
+        "rdf_resource_count": 2,
+        "record_count": 2,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-01656bd0-d819-11e9-8250-782bcb5df6ac",
+                "label": "Advanced Technologies Class Act",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b8d01c-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to query, present, or edit information stored in a database system."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-016582ee-d819-11e9-8250-782bcb5df6ac",
+                "label": "Advanced Technologies Class Act",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17a74b4b-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to plan, organize, staff, or control the completion of a product or set of tasks."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "Judicial Law Clerks",
+            "Lawyers"
+        ]
+    },
+    {
+        "software_name": "AEC Software FastTrack Schedule",
+        "normalized_name": "aec software fasttrack schedule",
+        "rdf_resource_count": 3,
+        "record_count": 3,
+        "rdf_resources": [
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-05881c06-9196-11ef-a783-005056bdd76e",
+                "label": "AEC Software FastTrack Schedule",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b8d01c-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to query, present, or edit information stored in a database system."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-015fd6c5-d819-11e9-8250-782bcb5df6ac",
+                "label": "AEC Software FastTrack Schedule",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17b6502d-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to plan or organize the activities of a person or group."
+                    }
+                ]
+            },
+            {
+                "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-059f92c9-9196-11ef-a783-005056bdd76e",
+                "label": "AEC Software FastTrack Schedule",
+                "parents": [
+                    {
+                        "uri": "https://www.onetcenter.org/ctdlasn/resources/ce-17a74b4b-4d80-11f1-8990-005056bdd76e",
+                        "label": "Software to plan, organize, staff, or control the completion of a product or set of tasks."
+                    }
+                ]
+            }
+        ],
+        "occupations": [
+            "Construction Managers",
+            "Information Technology Project Managers",
+            "Marketing Managers"
+        ]
+    }
+]
