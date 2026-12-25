@@ -1,61 +1,42 @@
-
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
-from typing import Optional, Any
-import logging
 
-from app.rag.retrieval import ask
+from app.rag.hybrid_rag import ask
 
 router = APIRouter()
-logger = logging.getLogger(__name__)
 
 
-class RAGRequest(BaseModel):
-    question: str = Field(..., min_length=3, description="User question")
-
-    # Metadata filters (optional)
-    title: Optional[str] = None
-    onetsoc_code: Optional[str] = None
-    hot_technology: Optional[str] = Field(default=None, pattern="^[YN]$")
-    in_demand: Optional[str] = Field(default=None, pattern="^[YN]$")
-
-    # Maximum number of retrieved chunks
-    top_k: int = Field(default=4, ge=1, le=4)
-
-
-class RAGResponse(BaseModel):
+class ChatRequest(BaseModel):
     question: str
-    result: Any
+    top_k: int = Field(default=4, ge=1, le=4)
+    graph_top_k: int = Field(default=5, ge=1)
+    title: str | None = None
+    onetsoc_code: str | None = None
+    hot_technology: str | None = None
+    in_demand: str | None = None
 
 
-@router.get("/health")
-def health_check():
-    return {
-        "status": "ok",
-        "service": "JobScope AI API"
-    }
-
-
-@router.post("/api/v1/rag/ask")
-def ask_question(request: RAGRequest):
+@router.post("/chat")
+def chat(request: ChatRequest):
     try:
-        result = ask(
+        return ask(
             question=request.question,
             top_k=request.top_k,
+            graph_top_k=request.graph_top_k,
             title=request.title,
             onetsoc_code=request.onetsoc_code,
             hot_technology=request.hot_technology,
-            in_demand=request.in_demand
+            in_demand=request.in_demand,
         )
 
-        return {
-            "question": request.question,
-            "result": result
-        }
+    except ValueError as exc:
+        raise HTTPException(
+            status_code=400,
+            detail=str(exc),
+        )
 
     except Exception:
-        logger.exception("RAG request failed")
         raise HTTPException(
             status_code=500,
-            detail="An error occurred while processing the RAG request."
+            detail="An internal error occurred while processing the question.",
         )
