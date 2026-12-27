@@ -1705,62 +1705,8 @@ Les travaux de Text Mining suivent la répartition définie entre les membres du
 
 Les résultats de ces expérimentations doivent être intégrés au rapport à partir des notebooks finaux. Les métriques ne sont pas renseignées ici tant que les résultats correspondants ne sont pas consolidés.
 
-# 21. Limites et perspectives
 
-## 21.1. Amélioration de la recherche des professions
 
-La recherche des professions du GraphRAG repose actuellement principalement sur une correspondance lexicale.
-
-Les améliorations envisagées sont :
-
-- Extraction plus précise des professions depuis les questions.
-- Recherche sémantique des occupations.
-- Amélioration du classement des professions candidates.
-- Réduction des résultats non pertinents.
-- Prise en charge des formulations alternatives.
-
-## 21.2. Amélioration du Hybrid RAG
-
-Plusieurs améliorations sont envisageables :
-
-- Amélioration de la stratégie de combinaison des contextes.
-- Déduplication des informations entre les deux branches.
-- Pondération des sources selon leur pertinence.
-- Gestion des résultats contradictoires.
-- Reranking des documents récupérés.
-- Contrôle de la provenance des informations.
-- Optimisation de la latence.
-
-## 21.3. Reranking
-
-L'intégration d'un mécanisme de reranking permettrait de réordonner les résultats récupérés selon leur pertinence réelle par rapport à la question.
-
-Un reranker pourrait notamment améliorer la sélection des occupations candidates et des logiciels associés.
-
-## 21.4. Évaluation complémentaire
-
-Les prochaines expérimentations pourront inclure :
-
-- Comparaison de plusieurs valeurs de K.
-- Évaluation séparée des différentes branches.
-- Comparaison des résultats avec et sans Metadata Filtering.
-- Comparaison GraphRAG et Hybrid RAG.
-- Analyse des erreurs de récupération.
-- Évaluation de la qualité des réponses générées.
-- Mesure de la latence et du coût.
-- Utilisation de métriques RAGAS.
-
-## 21.5. Visualisation du Knowledge Graph
-
-L'intégration de React Flow permettra de présenter les relations réellement explorées pendant chaque requête.
-
-L'utilisateur pourra notamment :
-
-- Identifier les professions retrouvées.
-- Explorer les logiciels associés.
-- Consulter les compétences RDF correspondantes.
-- Visualiser les relations parentes et enfants.
-- Consulter les détails des entités.
 
 ## 21.6. Intégration des travaux de Text Mining
 
